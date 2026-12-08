@@ -28,14 +28,14 @@ section+section{margin-top:72px}
 <h2>1. In short</h2>
 <ul>
 <li>You do not need to create an account or give an email address or phone number to play.</li>
-<li>The game contains no third-party analytics or tracking software (SDKs). It contains only two Google components: Google Play Billing for real-money purchases and Google AdMob for optional rewarded ads (sections 5 and 6).</li>
-<li>Your career save and settings are kept on your device.</li>
+<li>The game contains no third-party analytics or tracking software (SDKs). It contains only these Google components: Google Play Billing for real-money purchases, Google AdMob for optional rewarded ads and Google Play Games Services for optional sign-in and cloud save (sections 5, 6 and 7).</li>
+<li>Your career save and settings are kept on your device. If you are signed in to Google Play Games, a copy of the save is also kept in your own Google account (section 7).</li>
 <li>Anonymous usage records are kept only if you allow it, stay on your device and are not sent anywhere today.</li>
-<li>Data leaves your device only in these cases: when you open online mode yourself (to the game's online server), when you make a purchase (to Google Play), and when an ad offer appears on screen or you watch an ad (to Google AdMob).</li>
+<li>Data leaves your device only in these cases: when you open online mode yourself (to the game's online server), when you make a purchase (to Google Play), when an ad offer appears on screen or you watch an ad (to Google AdMob), and while you are signed in to Google Play Games (your save, to Saved Games in your Google account).</li>
 <li>We do not sell or rent your data, and we do not share it with anyone for advertising.</li>
 </ul>
 <h2>2. Data kept on your device</h2>
-<p>Career save: your player name (if you typed one; otherwise the name of the character you picked), your chosen character and look, your progress (level, league, skill tree, collection, in-game money), your match statistics and your settings. This save is kept in the app's own private storage and is not sent to us.</p>
+<p>Career save: your player name (if you typed one; otherwise the name of the character you picked), your chosen character and look, your progress (level, league, skill tree, collection, in-game money), your match statistics and your settings. This save is kept in the app's own private storage and is not sent to us. If you are signed in to Google Play Games, a copy is kept in your Google account (section 7).</p>
 <p>Preferences: language, sound, your data sharing choice and your notification preferences.</p>
 <p>Online identity: the first time you open online mode, a random identifier and a secret token are generated and stored on your device (see section 4).</p>
 <p>Purchase ledger: for every real-money purchase you make, the Google Play purchase token and the time it was granted are kept inside your career save, so the same purchase is never granted twice (see section 5).</p>
@@ -60,7 +60,7 @@ section+section{margin-top:72px}
 <ul>
 <li>Google Play takes and processes the payment. Your card or payment details never reach the game; we do not see them.</li>
 <li>The game receives only the following from Google Play: the product ID, purchase token, order number, purchase time, quantity and status (completed or pending).</li>
-<li>The purchase token and the time it was granted are kept in the career save on your device to prevent the same purchase from being granted twice. This information is not sent to us or to the game's online server.</li>
+<li>The purchase token and the time it was granted are kept in the career save on your device to prevent the same purchase from being granted twice. This information is not sent to us or to the game's online server; if you use cloud save, it is part of the copy kept in your Google account (section 7).</li>
 <li>The game reads the billing country of your Google Play account from Google Play. It is used only on your device, to decide whether paid card packs are offered in that country (for example, paid packs are not shown in Belgium and the Netherlands); it is not stored or sent.</li>
 <li>Permanent items (characters, gear) are restored from your Google Play purchase list when you reinstall the game. You can also request this under Settings &gt; Purchases &gt; Restore.</li>
 </ul>
@@ -75,11 +75,21 @@ section+section{margin-top:72px}
 <li>In regions where consent is required, you can change your ad consent choice at any time under Settings &gt; Purchases &gt; Ad privacy. You can reset or delete your advertising ID in Android settings.</li>
 </ul>
 <p>How Google uses ad data: policies.google.com/technologies/ads.</p>
-<h2>7. Android backup</h2>
-<p>If Google's backup feature is turned on for your device, Android may back up the app's data (including your career save and the files described in sections 2 and 3) to your own Google account. That backup is held by Google in your account; we have no access to it. You can manage backup in Android settings.</p>
-<h2>8. Permissions</h2>
+<h2>7. Google Play Games sign-in and cloud save</h2>
+<p>If Google Play Games Services is enabled in your version of the game, the game signs you in to Google Play Games automatically when it can; Google handles the sign-in and no password is entered in the game. You can also connect under Settings &gt; Play Games. You can always play without signing in; then nothing in this section happens.</p>
 <ul>
-<li>Internet: used for online mode and rewarded ads.</li>
+<li>From Google Play Games the game receives your Play Games display name (gamer tag). If you have not typed a player name yourself, it is used as your player name.</li>
+<li>While you are signed in, a copy of your save is written to Saved Games in your own Google account: after matches, when you return to the lobby and when the game goes to the background (at most once every two minutes otherwise). The copy contains everything in your career save (section 2): player name, character, progress, collection, in-game money, settings, the purchase ledger with Google Play purchase tokens (section 5), and your online identifier with its secret token (section 4). It is stored compressed, with a short description (level and match count) and a progress value.</li>
+<li>When you play on another device with the same Google account, the game reads this copy. If it has more progress than the save on that device, it replaces it; if the two cannot be compared, the game asks you which one to keep. The replaced copy stays on the device. Items unlocked and purchases recorded on either side are kept.</li>
+<li>If you delete your career while signed in, the cloud copy is replaced with a &quot;deleted&quot; marker that keeps only your collection and online identity, so the deleted career does not come back on another device.</li>
+<li>The cloud copy is held by Google in your Google account. We (the developer) have no access to it, and it is not sent to the game's online server.</li>
+<li>How Google processes Play Games data is governed by Google's privacy policy (policies.google.com/privacy).</li>
+</ul>
+<h2>8. Android backup</h2>
+<p>If Google's backup feature is turned on for your device, Android may back up the app's data (including your career save and the files described in sections 2 and 3) to your own Google account. That backup is held by Google in your account; we have no access to it. You can manage backup in Android settings.</p>
+<h2>9. Permissions</h2>
+<ul>
+<li>Internet: used for online mode, rewarded ads and the Play Games cloud save.</li>
 <li>Google Play Billing: for real-money purchases.</li>
 <li>Advertising ID (only in versions with the ad service enabled; added by the Google Mobile Ads software): so that Google can show ads.</li>
 <li>Vibration: haptic feedback during matches.</li>
@@ -88,29 +98,29 @@ section+section{margin-top:72px}
 <li>Run at start-up: to re-schedule planned reminders after the device restarts.</li>
 </ul>
 <p>The game does not ask for access to your location, camera, microphone, contacts or files.</p>
-<h2>9. Sharing</h2>
-<p>We do not sell your data and do not share it with anyone for advertising or marketing. In online mode your player name and online results are shown to other players (section 4). Purchases go through Google Play (section 5) and rewarded ads through Google AdMob (section 6); these services process the data they collect under Google's privacy policy. Apart from that, data may be disclosed to the competent authorities only where the law requires it.</p>
-<h2>10. Deleting your data and your rights</h2>
+<h2>10. Sharing</h2>
+<p>We do not sell your data and do not share it with anyone for advertising or marketing. In online mode your player name and online results are shown to other players (section 4). Purchases go through Google Play (section 5), rewarded ads through Google AdMob (section 6), and sign-in and cloud save through Google Play Games Services (section 7); these services process the data they collect under Google's privacy policy. Apart from that, data may be disclosed to the competent authorities only where the law requires it.</p>
+<h2>11. Deleting your data and your rights</h2>
 <ul>
 <li>Everything on the device: uninstalling the game, or clearing the app's data in Android settings, deletes your career save, preferences, usage records and online identity from your device.</li>
 <li>Career only: Settings &gt; Delete career.</li>
+<li>Cloud save: delete this game's data in the Google Play Games settings or in your Google account (myaccount.google.com). Uninstalling the game does not delete the cloud copy.</li>
 <li>Online record: you can ask for it to be deleted by writing to the contact address above with the player name you use in online mode. We will find your record and delete it.</li>
 </ul>
-<p>Depending on the law where you live (for example GDPR and the Turkish KVKK), you have the right to access your data, to have it corrected or deleted and to object to its processing. To exercise these rights, write to the same address. For data held by Google Play and Google AdMob, you can contact Google (myaccount.google.com).</p>
-<h2>11. Children</h2>
+<p>Depending on the law where you live (for example GDPR and the Turkish KVKK), you have the right to access your data, to have it corrected or deleted and to object to its processing. To exercise these rights, write to the same address. For data held by Google Play, Google AdMob and Google Play Games, you can contact Google (myaccount.google.com).</p>
+<h2>12. Children</h2>
 <p>The game does not knowingly collect personal data from children. If you believe a child has used a player name containing personal information in online mode, write to us and we will delete the record.</p>
-<h2>12. Security</h2>
+<h2>13. Security</h2>
 <p>Data on the device is kept in the app's private storage, which other apps cannot access. On the online server only a hash of your secret token is stored.</p>
-<h2>13. Features that are not yet present but planned</h2>
+<h2>14. Features that are not yet present but planned</h2>
 <p>The following are NOT in the game today. Before any of them is added, this policy will be updated and, where required, you will be asked for permission again.</p>
 <ul>
 <li>NOT YET PRESENT: Firebase Analytics and Crashlytics (Google). Once added, and if you have given permission, the anonymous usage and error records described in section 3 will be sent to Google's servers.</li>
-<li>NOT YET PRESENT: Sign-in with Google Play Games. Once added, your Play Games display name may be used as your player name.</li>
 <li>NOT YET PRESENT: Server-side verification of purchases. Once added, the purchase token will be sent to the game's server and to Google Play for that verification.</li>
 </ul>
-<h2>14. Changes</h2>
+<h2>15. Changes</h2>
 <p>If this policy changes, the effective date is updated and the new text is published in the game under Settings &gt; Privacy policy.</p>
-<h2>15. Contact</h2>
+<h2>16. Contact</h2>
 <p>Eazilo!</p>
 <p><a href="mailto:eazilodevp@gmail.com">eazilodevp@gmail.com</a></p>
 </section>
@@ -123,14 +133,14 @@ section+section{margin-top:72px}
 <h2>1. Kısaca</h2>
 <ul>
 <li>Oyunu oynamak için hesap açman, e-posta ya da telefon numarası vermen gerekmez.</li>
-<li>Üçüncü taraf analiz ya da izleme yazılımı (SDK) yoktur. Oyunda yalnız iki Google bileşeni bulunur: gerçek parayla satın alma için Google Play Faturalandırma ve isteğe bağlı ödüllü reklamlar için Google AdMob (bölüm 5 ve 6).</li>
-<li>Kariyer kaydın ve ayarların cihazında durur.</li>
+<li>Üçüncü taraf analiz ya da izleme yazılımı (SDK) yoktur. Oyunda yalnız şu Google bileşenleri bulunur: gerçek parayla satın alma için Google Play Faturalandırma, isteğe bağlı ödüllü reklamlar için Google AdMob ve isteğe bağlı giriş ile bulut kaydı için Google Play Games Hizmetleri (bölüm 5, 6 ve 7).</li>
+<li>Kariyer kaydın ve ayarların cihazında durur. Google Play Games'e giriş yaptıysan kaydın bir kopyası kendi Google hesabında da tutulur (bölüm 7).</li>
 <li>Anonim kullanım kayıtları yalnız sen izin verirsen tutulur, cihazında kalır ve bugün hiçbir yere gönderilmez.</li>
-<li>Cihazından dışarı veri yalnız şu durumlarda çıkar: online modu kendin açtığında (oyunun online sunucusuna), bir satın alma yaptığında (Google Play'e) ve reklam teklifi ekrana geldiğinde ya da bir reklam izlediğinde (Google AdMob'a).</li>
+<li>Cihazından dışarı veri yalnız şu durumlarda çıkar: online modu kendin açtığında (oyunun online sunucusuna), bir satın alma yaptığında (Google Play'e) reklam teklifi ekrana geldiğinde ya da bir reklam izlediğinde (Google AdMob'a) ve Google Play Games'e giriş yapmışken (kaydın, Google hesabındaki Kayıtlı Oyunlar'a).</li>
 <li>Verilerini satmayız, kiralamayız ve reklam amacıyla kimseyle paylaşmayız.</li>
 </ul>
 <h2>2. Cihazında duran veriler</h2>
-<p>Kariyer kaydı: oyuncu adın (sen yazdıysan; yazmadıysan seçtiğin karakterin adı), seçtiğin karakter ve görünüm, ilerlemen (seviye, lig, gelişim ağacı, koleksiyon, oyun içi para), maç istatistiklerin ve ayarların. Bu kayıt uygulamanın kendi özel depolama alanında tutulur ve bize gönderilmez.</p>
+<p>Kariyer kaydı: oyuncu adın (sen yazdıysan; yazmadıysan seçtiğin karakterin adı), seçtiğin karakter ve görünüm, ilerlemen (seviye, lig, gelişim ağacı, koleksiyon, oyun içi para), maç istatistiklerin ve ayarların. Bu kayıt uygulamanın kendi özel depolama alanında tutulur ve bize gönderilmez. Google Play Games'e giriş yaptıysan bir kopyası Google hesabında tutulur (bölüm 7).</p>
 <p>Tercihler: dil, ses, veri paylaşımı seçimin ve bildirim tercihlerin.</p>
 <p>Online kimlik: online modu ilk açtığında cihazında rastgele bir kimlik ve gizli bir belirteç üretilir ve cihazında saklanır (bkz. bölüm 4).</p>
 <p>Satın alma defteri: gerçek parayla yaptığın her satın almanın Google Play satın alma jetonu ve verildiği zaman, aynı satın almanın iki kez verilmemesi için kariyer kaydının içinde tutulur (bkz. bölüm 5).</p>
@@ -155,7 +165,7 @@ section+section{margin-top:72px}
 <ul>
 <li>Ödemeyi Google Play alır ve işler. Kart ya da ödeme bilgilerin oyuna gelmez; biz onları görmeyiz.</li>
 <li>Oyun Google Play'den yalnız şunları alır: ürün kimliği, satın alma jetonu, sipariş numarası, satın alma zamanı, adet ve durumu (tamamlandı ya da bekliyor).</li>
-<li>Satın alma jetonu ve verildiği zaman cihazındaki kariyer kaydında tutulur; aynı satın almanın iki kez verilmesini önler. Bu bilgiler bize ya da oyunun online sunucusuna gönderilmez.</li>
+<li>Satın alma jetonu ve verildiği zaman cihazındaki kariyer kaydında tutulur; aynı satın almanın iki kez verilmesini önler. Bu bilgiler bize ya da oyunun online sunucusuna gönderilmez; bulut kaydını kullanıyorsan Google hesabında tutulan kopyanın içindedir (bölüm 7).</li>
 <li>Oyun, Google Play hesabının fatura ülkesini Google Play'den okur. Bu bilgi yalnız cihazında, ücretli kart paketlerinin o ülkede sunulup sunulmayacağına karar vermek için kullanılır (örneğin Belçika ve Hollanda'da ücretli paket gösterilmez); saklanmaz ve gönderilmez.</li>
 <li>Kalıcı ürünler (karakter, ekipman) oyunu yeniden kurduğunda Google Play'deki satın alma listenden geri yüklenir. Ayarlar &gt; Satın alımlar &gt; Geri yükle ile de isteyebilirsin.</li>
 </ul>
@@ -170,11 +180,21 @@ section+section{margin-top:72px}
 <li>Reklam izni seçimini, izin gereken bölgelerde Ayarlar &gt; Satın alımlar &gt; Reklam gizliliği ile dilediğin an değiştirebilirsin. Reklam kimliğini Android ayarlarından sıfırlayabilir ya da silebilirsin.</li>
 </ul>
 <p>Google'ın reklam verilerini nasıl kullandığı: policies.google.com/technologies/ads.</p>
-<h2>7. Android yedeklemesi</h2>
-<p>Cihazında Google'ın yedekleme özelliği açıksa Android, uygulama verilerini (kariyer kaydın ve bölüm 2 ile 3'teki dosyalar dahil) kendi Google hesabına yedekleyebilir. Bu yedek Google tarafından, senin hesabında tutulur; bizim ona erişimimiz yoktur. Yedeklemeyi Android ayarlarından yönetebilirsin.</p>
-<h2>8. İzinler</h2>
+<h2>7. Google Play Games ile giriş ve bulut kaydı</h2>
+<p>Oyunun senin sürümünde Google Play Games Hizmetleri açıksa oyun, mümkün olduğunda seni Google Play Games'e kendiliğinden bağlar; girişi Google yapar, oyuna şifre girilmez. Ayarlar &gt; Play Games'ten de bağlanabilirsin. Giriş yapmadan oynamak her zaman mümkündür; o zaman bu bölümdeki hiçbir şey olmaz.</p>
 <ul>
-<li>İnternet: online mod ve ödüllü reklamlar için kullanılır.</li>
+<li>Oyun Google Play Games'ten Play Games görünen adını (oyuncu etiketi) alır. Kendin bir oyuncu adı yazmadıysan bu ad oyuncu adın olarak kullanılır.</li>
+<li>Giriş yapmışken kaydının bir kopyası kendi Google hesabındaki Kayıtlı Oyunlar'a (Saved Games) yazılır: maçlardan sonra, lobiye döndüğünde ve oyun arka plana geçtiğinde (bunların dışında en çok iki dakikada bir). Kopya kariyer kaydındaki her şeyi içerir (bölüm 2): oyuncu adı, karakter, ilerleme, koleksiyon, oyun içi para, ayarlar, Google Play satın alma jetonlarıyla satın alma defteri (bölüm 5) ve gizli belirteciyle birlikte online kimliğin (bölüm 4). Sıkıştırılmış olarak, kısa bir açıklama (seviye ve maç sayısı) ve bir ilerleme değeriyle saklanır.</li>
+<li>Aynı Google hesabıyla başka bir cihazda oynadığında oyun bu kopyayı okur. Kopyada o cihazdaki kayıttan daha çok ilerleme varsa onun yerine geçer; ikisi karşılaştırılamıyorsa hangisinin kalacağını sana sorar. Yerine geçilen kopya cihazda kalır. İki taraftan birinde açılmış eşyalar ve kaydedilmiş satın almalar korunur.</li>
+<li>Giriş yapmışken kariyerini silersen buluttaki kopyanın yerine yalnız koleksiyonunu ve online kimliğini taşıyan bir &quot;silindi&quot; işareti yazılır; böylece silinen kariyer başka cihazda geri gelmez.</li>
+<li>Buluttaki kopyayı Google, senin Google hesabında tutar. Biz (geliştirici) ona erişemeyiz; oyunun online sunucusuna da gönderilmez.</li>
+<li>Google'ın Play Games verilerini nasıl işlediği Google'ın gizlilik politikasına tabidir (policies.google.com/privacy).</li>
+</ul>
+<h2>8. Android yedeklemesi</h2>
+<p>Cihazında Google'ın yedekleme özelliği açıksa Android, uygulama verilerini (kariyer kaydın ve bölüm 2 ile 3'teki dosyalar dahil) kendi Google hesabına yedekleyebilir. Bu yedek Google tarafından, senin hesabında tutulur; bizim ona erişimimiz yoktur. Yedeklemeyi Android ayarlarından yönetebilirsin.</p>
+<h2>9. İzinler</h2>
+<ul>
+<li>İnternet: online mod, ödüllü reklamlar ve Play Games bulut kaydı için kullanılır.</li>
 <li>Google Play Faturalandırma: gerçek parayla satın alma için.</li>
 <li>Reklam kimliği (yalnız reklam hizmeti etkin sürümde, Google Mobile Ads yazılımıyla gelir): Google'ın reklam gösterebilmesi için.</li>
 <li>Titreşim: maç içi dokunsal geri bildirim.</li>
@@ -183,29 +203,29 @@ section+section{margin-top:72px}
 <li>Cihaz açılışında çalışma: yeniden başlatmadan sonra planlı hatırlatmaları geri kurmak için.</li>
 </ul>
 <p>Oyun konum, kamera, mikrofon, kişiler ya da dosyalarına erişim istemez.</p>
-<h2>9. Paylaşım</h2>
-<p>Verilerini satmayız ve reklam ya da pazarlama amacıyla kimseyle paylaşmayız. Online modda oyuncu adın ve online sonuçların diğer oyunculara gösterilir (bölüm 4). Satın almalar Google Play üzerinden (bölüm 5), ödüllü reklamlar Google AdMob üzerinden (bölüm 6) yürür; bu hizmetler kendi topladıkları verileri Google'ın gizlilik politikasına göre işler. Bunun dışında veriler yalnız yasal bir zorunluluk doğduğunda yetkili makamlarla paylaşılabilir.</p>
-<h2>10. Verilerini silme ve hakların</h2>
+<h2>10. Paylaşım</h2>
+<p>Verilerini satmayız ve reklam ya da pazarlama amacıyla kimseyle paylaşmayız. Online modda oyuncu adın ve online sonuçların diğer oyunculara gösterilir (bölüm 4). Satın almalar Google Play üzerinden (bölüm 5), ödüllü reklamlar Google AdMob üzerinden (bölüm 6), giriş ve bulut kaydı Google Play Games Hizmetleri üzerinden (bölüm 7) yürür; bu hizmetler kendi topladıkları verileri Google'ın gizlilik politikasına göre işler. Bunun dışında veriler yalnız yasal bir zorunluluk doğduğunda yetkili makamlarla paylaşılabilir.</p>
+<h2>11. Verilerini silme ve hakların</h2>
 <ul>
 <li>Cihazdaki her şey: oyunu kaldırmak ya da Android ayarlarından uygulama verilerini temizlemek kariyer kaydını, tercihleri, kullanım kayıtlarını ve online kimliğini cihazından siler.</li>
 <li>Yalnız kariyer: Ayarlar &gt; Kariyeri sil.</li>
+<li>Bulut kaydı: Google Play Games ayarlarından ya da Google hesabından (myaccount.google.com) bu oyunun verilerini sil. Oyunu kaldırmak buluttaki kopyayı silmez.</li>
 <li>Online kayıt: yukarıdaki iletişim adresine online modda kullandığın oyuncu adını yazarak silinmesini isteyebilirsin. Kaydını bulur ve sileriz.</li>
 </ul>
-<p>Yaşadığın ülkenin yasalarına göre (örneğin KVKK ve GDPR) verilerine erişme, düzeltilmesini ya da silinmesini isteme ve işlenmesine itiraz etme haklarına sahipsin. Bu hakları kullanmak için aynı adrese yazabilirsin. Google Play ve Google AdMob'un tuttuğu veriler için Google'a başvurabilirsin (myaccount.google.com).</p>
-<h2>11. Çocuklar</h2>
+<p>Yaşadığın ülkenin yasalarına göre (örneğin KVKK ve GDPR) verilerine erişme, düzeltilmesini ya da silinmesini isteme ve işlenmesine itiraz etme haklarına sahipsin. Bu hakları kullanmak için aynı adrese yazabilirsin. Google Play, Google AdMob ve Google Play Games'in tuttuğu veriler için Google'a başvurabilirsin (myaccount.google.com).</p>
+<h2>12. Çocuklar</h2>
 <p>Oyun, çocuklardan bilerek kişisel veri toplamaz. Bir çocuğun online modda kişisel bilgi içeren bir oyuncu adı kullandığını düşünüyorsan bize yaz; kaydı sileriz.</p>
-<h2>12. Güvenlik</h2>
+<h2>13. Güvenlik</h2>
 <p>Cihazdaki veriler uygulamanın özel depolama alanında durur ve diğer uygulamalar erişemez. Online sunucuda gizli belirtecin yalnız özeti saklanır.</p>
-<h2>13. Henüz olmayan, eklenmesi planlanan özellikler</h2>
+<h2>14. Henüz olmayan, eklenmesi planlanan özellikler</h2>
 <p>Aşağıdakiler bugün oyunda YOKTUR. Herhangi biri eklenmeden önce bu politika güncellenecek ve gerekiyorsa senden yeniden izin istenecektir.</p>
 <ul>
 <li>HENÜZ YOK: Firebase Analytics ve Crashlytics (Google). Eklendiğinde, izin verdiysen bölüm 3'teki anonim kullanım ve hata kayıtları Google'ın sunucularına gönderilecektir.</li>
-<li>HENÜZ YOK: Google Play Games ile giriş. Eklendiğinde Play Games görünen adın oyuncu adı olarak kullanılabilecektir.</li>
 <li>HENÜZ YOK: Satın almaların bir sunucuda doğrulanması. Eklendiğinde satın alma jetonu bu doğrulama için oyunun sunucusuna ve Google Play'e gönderilecektir.</li>
 </ul>
-<h2>14. Değişiklikler</h2>
+<h2>15. Değişiklikler</h2>
 <p>Bu politika değişirse yürürlük tarihi güncellenir ve yeni metin oyunda Ayarlar &gt; Gizlilik politikası altında yayımlanır.</p>
-<h2>15. İletişim</h2>
+<h2>16. İletişim</h2>
 <p>Eazilo!</p>
 <p><a href="mailto:eazilodevp@gmail.com">eazilodevp@gmail.com</a></p>
 </section>
@@ -218,14 +238,14 @@ section+section{margin-top:72px}
 <h2>1. 简述</h2>
 <ul>
 <li>你无需创建账号，也无需提供电子邮箱地址或电话号码即可游玩。</li>
-<li>游戏中没有任何第三方分析或追踪软件（SDK）。游戏只包含两个 Google 组件：用于真实货币购买的 Google Play Billing，以及用于可选激励广告的 Google AdMob（第 5 节和第 6 节）。</li>
-<li>你的生涯存档和设置保存在你的设备上。</li>
+<li>游戏中没有任何第三方分析或追踪软件（SDK）。游戏只包含以下 Google 组件：用于真实货币购买的 Google Play Billing、用于可选激励广告的 Google AdMob，以及用于可选登录和云存档的 Google Play Games Services（第 5 节、第 6 节和第 7 节）。</li>
+<li>你的生涯存档和设置保存在你的设备上。如果你已登录 Google Play Games，存档的一份副本还会保存在你自己的 Google 账号中（第 7 节）。</li>
 <li>匿名使用记录只有在你允许的情况下才会保存，且仅保留在你的设备上，目前不会发送到任何地方。</li>
-<li>数据只会在以下情况下离开你的设备：你自己打开在线模式时（发送到游戏的在线服务器）、你进行购买时（发送到 Google Play），以及广告邀请出现在屏幕上或你观看广告时（发送到 Google AdMob）。</li>
+<li>数据只会在以下情况下离开你的设备：你自己打开在线模式时（发送到游戏的在线服务器）、你进行购买时（发送到 Google Play）、广告邀请出现在屏幕上或你观看广告时（发送到 Google AdMob），以及你登录 Google Play Games 期间（你的存档，发送到你 Google 账号中的“已保存的游戏”）。</li>
 <li>我们不会出售或出租你的数据，也不会出于广告目的与任何人分享你的数据。</li>
 </ul>
 <h2>2. 保存在你设备上的数据</h2>
-<p>生涯存档：你的球员名称（如果你输入过；否则为你所选角色的名称）、你选择的角色和外观、你的进度（等级、联赛、技能树、收藏、游戏内货币）、你的比赛统计数据以及你的设置。此存档保存在应用自身的私有存储空间中，不会发送给我们。</p>
+<p>生涯存档：你的球员名称（如果你输入过；否则为你所选角色的名称）、你选择的角色和外观、你的进度（等级、联赛、技能树、收藏、游戏内货币）、你的比赛统计数据以及你的设置。此存档保存在应用自身的私有存储空间中，不会发送给我们。如果你已登录 Google Play Games，一份副本会保存在你的 Google 账号中（第 7 节）。</p>
 <p>偏好设置：语言、声音、你的数据分享选择以及你的通知偏好。</p>
 <p>在线身份：你第一次打开在线模式时，会在你的设备上生成一个随机标识符和一个秘密令牌，并保存在你的设备上（见第 4 节）。</p>
 <p>购买记录：对于你的每一笔真实货币购买，Google Play 购买令牌及其发放时间会保存在你的生涯存档中，以确保同一笔购买永远不会被发放两次（见第 5 节）。</p>
@@ -250,7 +270,7 @@ section+section{margin-top:72px}
 <ul>
 <li>付款由 Google Play 收取和处理。你的银行卡或付款信息永远不会传到游戏中；我们看不到这些信息。</li>
 <li>游戏只从 Google Play 接收以下信息：产品 ID、购买令牌、订单号、购买时间、数量和状态（已完成或待处理）。</li>
-<li>购买令牌及其发放时间保存在你设备上的生涯存档中，以防止同一笔购买被发放两次。这些信息不会发送给我们，也不会发送到游戏的在线服务器。</li>
+<li>购买令牌及其发放时间保存在你设备上的生涯存档中，以防止同一笔购买被发放两次。这些信息不会发送给我们，也不会发送到游戏的在线服务器；如果你使用云存档，这些信息是保存在你 Google 账号中的副本的一部分（第 7 节）。</li>
 <li>游戏会从 Google Play 读取你的 Google Play 账号的结算国家/地区。该信息只在你的设备上使用，用于决定是否在该国家/地区提供付费卡包（例如，在比利时和荷兰不显示付费卡包）；该信息不会被保存或发送。</li>
 <li>当你重新安装游戏时，永久物品（角色、装备）会根据你的 Google Play 购买列表恢复。你也可以在“设置 &gt; 购买项目 &gt; 恢复”中请求恢复。</li>
 </ul>
@@ -265,11 +285,21 @@ section+section{margin-top:72px}
 <li>在需要同意的地区，你可以随时在“设置 &gt; 购买项目 &gt; 广告隐私”中更改你的广告同意选择。你可以在 Android 设置中重置或删除你的广告 ID。</li>
 </ul>
 <p>Google 如何使用广告数据：policies.google.com/technologies/ads。</p>
-<h2>7. Android 备份</h2>
-<p>如果你的设备开启了 Google 的备份功能，Android 可能会将应用数据（包括你的生涯存档以及第 2 节和第 3 节中描述的文件）备份到你自己的 Google 账号中。该备份由 Google 保存在你的账号中；我们无法访问它。你可以在 Android 设置中管理备份。</p>
-<h2>8. 权限</h2>
+<h2>7. Google Play Games 登录和云存档</h2>
+<p>如果你的游戏版本启用了 Google Play Games Services，游戏会在可行时自动让你登录 Google Play Games；登录由 Google 处理，游戏中不会输入任何密码。你也可以在“设置 &gt; Play Games”中进行连接。你随时都可以不登录而直接游玩；这样，本节所述的内容都不会发生。</p>
 <ul>
-<li>互联网：用于在线模式和激励广告。</li>
+<li>游戏会从 Google Play Games 接收你的 Play Games 显示名称（玩家代号）。如果你没有自己输入球员名称，该名称会被用作你的球员名称。</li>
+<li>在你登录期间，你的存档副本会写入你自己 Google 账号中的“已保存的游戏”（Saved Games）：在比赛结束后、你返回大厅时以及游戏切换到后台时（除此之外最多每两分钟一次）。该副本包含你生涯存档中的所有内容（第 2 节）：球员名称、角色、进度、收藏、游戏内货币、设置、含有 Google Play 购买令牌的购买记录（第 5 节），以及你的在线标识符及其秘密令牌（第 4 节）。副本以压缩形式保存，并附有一段简短说明（等级和比赛场数）和一个进度值。</li>
+<li>当你使用同一个 Google 账号在另一台设备上游玩时，游戏会读取这份副本。如果它的进度多于该设备上的存档，就会替换该存档；如果两者无法比较，游戏会询问你要保留哪一份。被替换的副本会保留在该设备上。任何一方已解锁的物品和已记录的购买都会保留。</li>
+<li>如果你在登录期间删除了生涯，云端副本会被替换为一个“已删除”标记，该标记只保留你的收藏和在线身份，这样已删除的生涯就不会在另一台设备上恢复。</li>
+<li>云端副本由 Google 保存在你的 Google 账号中。我们（开发者）无法访问它，它也不会发送到游戏的在线服务器。</li>
+<li>Google 如何处理 Play Games 数据受 Google 隐私政策（policies.google.com/privacy）约束。</li>
+</ul>
+<h2>8. Android 备份</h2>
+<p>如果你的设备开启了 Google 的备份功能，Android 可能会将应用数据（包括你的生涯存档以及第 2 节和第 3 节中描述的文件）备份到你自己的 Google 账号中。该备份由 Google 保存在你的账号中；我们无法访问它。你可以在 Android 设置中管理备份。</p>
+<h2>9. 权限</h2>
+<ul>
+<li>互联网：用于在线模式、激励广告和 Play Games 云存档。</li>
 <li>Google Play Billing：用于真实货币购买。</li>
 <li>广告 ID（仅限启用了广告服务的版本；由 Google Mobile Ads 软件添加）：以便 Google 能够展示广告。</li>
 <li>振动：比赛中的触感反馈。</li>
@@ -278,29 +308,29 @@ section+section{margin-top:72px}
 <li>开机运行：用于在设备重启后重新安排已计划的提醒。</li>
 </ul>
 <p>游戏不会请求访问你的位置、相机、麦克风、联系人或文件。</p>
-<h2>9. 分享</h2>
-<p>我们不会出售你的数据，也不会出于广告或营销目的与任何人分享你的数据。在在线模式下，你的球员名称和在线成绩会显示给其他玩家（第 4 节）。购买通过 Google Play 进行（第 5 节），激励广告通过 Google AdMob 进行（第 6 节）；这些服务会根据 Google 隐私政策处理它们收集的数据。除此之外，只有在法律要求的情况下，数据才可能被披露给主管机关。</p>
-<h2>10. 删除你的数据以及你的权利</h2>
+<h2>10. 分享</h2>
+<p>我们不会出售你的数据，也不会出于广告或营销目的与任何人分享你的数据。在在线模式下，你的球员名称和在线成绩会显示给其他玩家（第 4 节）。购买通过 Google Play 进行（第 5 节），激励广告通过 Google AdMob 进行（第 6 节），登录和云存档通过 Google Play Games Services 进行（第 7 节）；这些服务会根据 Google 隐私政策处理它们收集的数据。除此之外，只有在法律要求的情况下，数据才可能被披露给主管机关。</p>
+<h2>11. 删除你的数据以及你的权利</h2>
 <ul>
 <li>设备上的所有数据：卸载游戏，或在 Android 设置中清除应用数据，会从你的设备上删除你的生涯存档、偏好设置、使用记录和在线身份。</li>
 <li>仅删除生涯：设置 &gt; 删除生涯。</li>
+<li>云存档：在 Google Play Games 设置或你的 Google 账号（myaccount.google.com）中删除本游戏的数据。卸载游戏不会删除云端副本。</li>
 <li>在线记录：你可以写信到上方的联系地址，附上你在在线模式中使用的球员名称，要求删除该记录。我们会找到你的记录并将其删除。</li>
 </ul>
-<p>根据你所在地的法律（例如 GDPR 和土耳其的 KVKK），你有权访问你的数据、要求更正或删除你的数据，以及反对对你数据的处理。如需行使这些权利，请写信到同一地址。对于 Google Play 和 Google AdMob 保存的数据，你可以联系 Google（myaccount.google.com）。</p>
-<h2>11. 儿童</h2>
+<p>根据你所在地的法律（例如 GDPR 和土耳其的 KVKK），你有权访问你的数据、要求更正或删除你的数据，以及反对对你数据的处理。如需行使这些权利，请写信到同一地址。对于 Google Play、Google AdMob 和 Google Play Games 保存的数据，你可以联系 Google（myaccount.google.com）。</p>
+<h2>12. 儿童</h2>
 <p>游戏不会故意收集儿童的个人数据。如果你认为有儿童在在线模式中使用了包含个人信息的球员名称，请写信给我们，我们会删除该记录。</p>
-<h2>12. 安全</h2>
+<h2>13. 安全</h2>
 <p>设备上的数据保存在应用的私有存储空间中，其他应用无法访问。在线服务器上只保存你的秘密令牌的哈希值。</p>
-<h2>13. 尚未提供但已计划的功能</h2>
+<h2>14. 尚未提供但已计划的功能</h2>
 <p>以下内容目前游戏中尚未提供。在加入其中任何一项之前，本政策将会更新，并在需要时再次征求你的许可。</p>
 <ul>
 <li>尚未提供：Firebase Analytics 和 Crashlytics（Google）。加入后，如果你已给予许可，第 3 节中描述的匿名使用记录和错误记录将会发送到 Google 的服务器。</li>
-<li>尚未提供：通过 Google Play Games 登录。加入后，你的 Play Games 显示名称可能会被用作你的球员名称。</li>
 <li>尚未提供：在服务器端验证购买。加入后，购买令牌将发送到游戏的服务器和 Google Play 以进行该验证。</li>
 </ul>
-<h2>14. 变更</h2>
+<h2>15. 变更</h2>
 <p>如果本政策发生变更，生效日期会随之更新，新文本会在游戏中的“设置 &gt; 隐私政策”下发布。</p>
-<h2>15. 联系方式</h2>
+<h2>16. 联系方式</h2>
 <p>Eazilo!</p>
 <p><a href="mailto:eazilodevp@gmail.com">eazilodevp@gmail.com</a></p>
 </section>
@@ -313,14 +343,14 @@ section+section{margin-top:72px}
 <h2>1. संक्षेप में</h2>
 <ul>
 <li>खेलने के लिए तुम्हें कोई अकाउंट बनाने या ईमेल पता या फ़ोन नंबर देने की ज़रूरत नहीं है।</li>
-<li>गेम में कोई थर्ड-पार्टी एनालिटिक्स या ट्रैकिंग सॉफ़्टवेयर (SDK) नहीं है। इसमें सिर्फ़ दो Google कंपोनेंट हैं: असली पैसे से खरीदारी के लिए Google Play Billing और वैकल्पिक इनाम वाले विज्ञापनों के लिए Google AdMob (सेक्शन 5 और 6)।</li>
-<li>तुम्हारा करियर सेव और सेटिंग्स तुम्हारे डिवाइस पर रहते हैं।</li>
+<li>गेम में कोई थर्ड-पार्टी एनालिटिक्स या ट्रैकिंग सॉफ़्टवेयर (SDK) नहीं है। इसमें सिर्फ़ ये Google कंपोनेंट हैं: असली पैसे से खरीदारी के लिए Google Play Billing, वैकल्पिक इनाम वाले विज्ञापनों के लिए Google AdMob, और वैकल्पिक साइन-इन और क्लाउड सेव के लिए Google Play Games Services (सेक्शन 5, 6 और 7)।</li>
+<li>तुम्हारा करियर सेव और सेटिंग्स तुम्हारे डिवाइस पर रहते हैं। अगर तुम Google Play Games में साइन-इन हो, तो सेव की एक कॉपी तुम्हारे अपने Google अकाउंट में भी रखी जाती है (सेक्शन 7)।</li>
 <li>गुमनाम यूसेज रिकॉर्ड सिर्फ़ तभी रखे जाते हैं जब तुम इजाज़त दो, वे तुम्हारे डिवाइस पर ही रहते हैं और आज कहीं नहीं भेजे जाते।</li>
-<li>डेटा तुम्हारे डिवाइस से सिर्फ़ इन हालात में बाहर जाता है: जब तुम खुद ऑनलाइन मोड खोलते हो (गेम के ऑनलाइन सर्वर पर), जब तुम कोई खरीदारी करते हो (Google Play पर), और जब स्क्रीन पर विज्ञापन का ऑफ़र आता है या तुम कोई विज्ञापन देखते हो (Google AdMob पर)।</li>
+<li>डेटा तुम्हारे डिवाइस से सिर्फ़ इन हालात में बाहर जाता है: जब तुम खुद ऑनलाइन मोड खोलते हो (गेम के ऑनलाइन सर्वर पर), जब तुम कोई खरीदारी करते हो (Google Play पर), जब स्क्रीन पर विज्ञापन का ऑफ़र आता है या तुम कोई विज्ञापन देखते हो (Google AdMob पर), और जब तक तुम Google Play Games में साइन-इन हो (तुम्हारा सेव, तुम्हारे Google अकाउंट के Saved Games में)।</li>
 <li>हम तुम्हारा डेटा न बेचते हैं, न किराए पर देते हैं, और न ही विज्ञापन के लिए किसी के साथ शेयर करते हैं।</li>
 </ul>
 <h2>2. तुम्हारे डिवाइस पर रखा जाने वाला डेटा</h2>
-<p>करियर सेव: तुम्हारा प्लेयर नाम (अगर तुमने लिखा हो; वरना तुम्हारे चुने हुए किरदार का नाम), तुम्हारा चुना हुआ किरदार और लुक, तुम्हारी प्रगति (लेवल, लीग, स्किल ट्री, कलेक्शन, इन-गेम पैसे), तुम्हारे मैच के आँकड़े और तुम्हारी सेटिंग्स। यह सेव ऐप के अपने प्राइवेट स्टोरेज में रखा जाता है और हमें नहीं भेजा जाता।</p>
+<p>करियर सेव: तुम्हारा प्लेयर नाम (अगर तुमने लिखा हो; वरना तुम्हारे चुने हुए किरदार का नाम), तुम्हारा चुना हुआ किरदार और लुक, तुम्हारी प्रगति (लेवल, लीग, स्किल ट्री, कलेक्शन, इन-गेम पैसे), तुम्हारे मैच के आँकड़े और तुम्हारी सेटिंग्स। यह सेव ऐप के अपने प्राइवेट स्टोरेज में रखा जाता है और हमें नहीं भेजा जाता। अगर तुम Google Play Games में साइन-इन हो, तो इसकी एक कॉपी तुम्हारे Google अकाउंट में रखी जाती है (सेक्शन 7)।</p>
 <p>पसंद: भाषा, आवाज़, तुम्हारा डेटा शेयरिंग का चुनाव और तुम्हारी नोटिफ़िकेशन से जुड़ी पसंद।</p>
 <p>ऑनलाइन पहचान: जब तुम पहली बार ऑनलाइन मोड खोलते हो, तो तुम्हारे डिवाइस पर एक रैंडम पहचानकर्ता और एक गुप्त टोकन बनाया जाता है और वहीं सेव किया जाता है (सेक्शन 4 देखो)।</p>
 <p>खरीदारी का रिकॉर्ड: असली पैसे से की गई हर खरीदारी का Google Play परचेज़ टोकन और उसे देने का समय तुम्हारे करियर सेव के अंदर रखा जाता है, ताकि एक ही खरीदारी दो बार न दी जाए (सेक्शन 5 देखो)।</p>
@@ -345,7 +375,7 @@ section+section{margin-top:72px}
 <ul>
 <li>पेमेंट Google Play लेता है और प्रोसेस करता है। तुम्हारे कार्ड या पेमेंट की जानकारी गेम तक कभी नहीं पहुँचती; हम उसे नहीं देखते।</li>
 <li>गेम को Google Play से सिर्फ़ ये मिलता है: प्रोडक्ट ID, परचेज़ टोकन, ऑर्डर नंबर, खरीदारी का समय, मात्रा और स्थिति (पूरी हुई या पेंडिंग)।</li>
-<li>परचेज़ टोकन और उसे देने का समय तुम्हारे डिवाइस पर करियर सेव में रखा जाता है, ताकि एक ही खरीदारी दो बार न दी जाए। यह जानकारी न हमें भेजी जाती है, न गेम के ऑनलाइन सर्वर पर।</li>
+<li>परचेज़ टोकन और उसे देने का समय तुम्हारे डिवाइस पर करियर सेव में रखा जाता है, ताकि एक ही खरीदारी दो बार न दी जाए। यह जानकारी न हमें भेजी जाती है, न गेम के ऑनलाइन सर्वर पर; अगर तुम क्लाउड सेव इस्तेमाल करते हो, तो यह तुम्हारे Google अकाउंट में रखी कॉपी का हिस्सा होती है (सेक्शन 7)।</li>
 <li>गेम तुम्हारे Google Play अकाउंट का बिलिंग देश Google Play से पढ़ता है। इसका इस्तेमाल सिर्फ़ तुम्हारे डिवाइस पर यह तय करने के लिए होता है कि उस देश में पेड कार्ड पैक दिखाए जाएँ या नहीं (उदाहरण के लिए, बेल्जियम और नीदरलैंड्स में पेड पैक नहीं दिखाए जाते); इसे न स्टोर किया जाता है, न भेजा जाता है।</li>
 <li>स्थायी आइटम (किरदार, गियर) गेम दोबारा इंस्टॉल करने पर तुम्हारी Google Play खरीदारी की सूची से वापस आ जाते हैं। तुम यह सेटिंग्स &gt; खरीदारी &gt; रिस्टोर में भी माँग सकते हो।</li>
 </ul>
@@ -360,11 +390,21 @@ section+section{margin-top:72px}
 <li>जिन क्षेत्रों में सहमति ज़रूरी है, वहाँ तुम विज्ञापन सहमति का अपना चुनाव कभी भी सेटिंग्स &gt; खरीदारी &gt; ऐड प्राइवेसी में बदल सकते हो। तुम अपनी विज्ञापन ID को Android सेटिंग्स में रीसेट या डिलीट कर सकते हो।</li>
 </ul>
 <p>Google विज्ञापन डेटा का इस्तेमाल कैसे करता है: policies.google.com/technologies/ads।</p>
-<h2>7. Android बैकअप</h2>
-<p>अगर तुम्हारे डिवाइस पर Google का बैकअप फ़ीचर चालू है, तो Android ऐप के डेटा (तुम्हारे करियर सेव और सेक्शन 2 और 3 में बताई गई फ़ाइलों समेत) का बैकअप तुम्हारे अपने Google अकाउंट में ले सकता है। वह बैकअप Google तुम्हारे अकाउंट में रखता है; हमारी उस तक कोई पहुँच नहीं है। तुम बैकअप को Android सेटिंग्स में मैनेज कर सकते हो।</p>
-<h2>8. अनुमतियाँ</h2>
+<h2>7. Google Play Games साइन-इन और क्लाउड सेव</h2>
+<p>अगर गेम के तुम्हारे वर्ज़न में Google Play Games Services चालू है, तो जब भी मुमकिन हो गेम तुम्हें अपने-आप Google Play Games में साइन-इन कर देता है; साइन-इन Google संभालता है और गेम में कोई पासवर्ड नहीं डाला जाता। तुम सेटिंग्स &gt; Play Games में जाकर भी कनेक्ट कर सकते हो। तुम हमेशा बिना साइन-इन किए खेल सकते हो; तब इस सेक्शन में बताई गई कोई भी चीज़ नहीं होती।</p>
 <ul>
-<li>इंटरनेट: ऑनलाइन मोड और इनाम वाले विज्ञापनों के लिए इस्तेमाल होता है।</li>
+<li>गेम को Google Play Games से तुम्हारा Play Games डिस्प्ले नाम (गेमर टैग) मिलता है। अगर तुमने खुद कोई प्लेयर नाम नहीं लिखा है, तो यही नाम तुम्हारे प्लेयर नाम के रूप में इस्तेमाल होता है।</li>
+<li>जब तक तुम साइन-इन हो, तुम्हारे सेव की एक कॉपी तुम्हारे अपने Google अकाउंट के Saved Games में लिखी जाती है: मैचों के बाद, जब तुम लॉबी में लौटते हो और जब गेम बैकग्राउंड में जाता है (इनके अलावा ज़्यादा से ज़्यादा हर दो मिनट में एक बार)। इस कॉपी में तुम्हारे करियर सेव की हर चीज़ होती है (सेक्शन 2): प्लेयर नाम, किरदार, प्रगति, कलेक्शन, इन-गेम पैसे, सेटिंग्स, Google Play परचेज़ टोकन के साथ खरीदारी का रिकॉर्ड (सेक्शन 5), और तुम्हारा ऑनलाइन पहचानकर्ता उसके गुप्त टोकन के साथ (सेक्शन 4)। इसे कंप्रेस करके, एक छोटे विवरण (लेवल और मैचों की गिनती) और एक प्रगति वैल्यू के साथ रखा जाता है।</li>
+<li>जब तुम उसी Google अकाउंट से किसी दूसरे डिवाइस पर खेलते हो, तो गेम यह कॉपी पढ़ता है। अगर इसमें उस डिवाइस के सेव से ज़्यादा प्रगति है, तो यह उसकी जगह ले लेती है; अगर दोनों की तुलना नहीं हो सकती, तो गेम तुमसे पूछता है कि कौन-सी रखनी है। जिस कॉपी की जगह ली गई, वह डिवाइस पर बनी रहती है। दोनों में से किसी भी तरफ़ अनलॉक किए गए आइटम और दर्ज की गई खरीदारियाँ बनी रहती हैं।</li>
+<li>अगर तुम साइन-इन रहते हुए अपना करियर डिलीट करते हो, तो क्लाउड कॉपी की जगह एक &quot;डिलीट किया गया&quot; निशान रख दिया जाता है, जिसमें सिर्फ़ तुम्हारा कलेक्शन और ऑनलाइन पहचान रहती है, ताकि डिलीट किया गया करियर किसी दूसरे डिवाइस पर वापस न आए।</li>
+<li>क्लाउड कॉपी Google तुम्हारे Google अकाउंट में रखता है। हमारी (डेवलपर की) उस तक कोई पहुँच नहीं है, और वह गेम के ऑनलाइन सर्वर पर नहीं भेजी जाती।</li>
+<li>Google, Play Games डेटा को कैसे प्रोसेस करता है, यह Google की प्राइवेसी पॉलिसी (policies.google.com/privacy) के तहत आता है।</li>
+</ul>
+<h2>8. Android बैकअप</h2>
+<p>अगर तुम्हारे डिवाइस पर Google का बैकअप फ़ीचर चालू है, तो Android ऐप के डेटा (तुम्हारे करियर सेव और सेक्शन 2 और 3 में बताई गई फ़ाइलों समेत) का बैकअप तुम्हारे अपने Google अकाउंट में ले सकता है। वह बैकअप Google तुम्हारे अकाउंट में रखता है; हमारी उस तक कोई पहुँच नहीं है। तुम बैकअप को Android सेटिंग्स में मैनेज कर सकते हो।</p>
+<h2>9. अनुमतियाँ</h2>
+<ul>
+<li>इंटरनेट: ऑनलाइन मोड, इनाम वाले विज्ञापनों और Play Games क्लाउड सेव के लिए इस्तेमाल होता है।</li>
 <li>Google Play Billing: असली पैसे से खरीदारी के लिए।</li>
 <li>विज्ञापन ID (सिर्फ़ उन वर्ज़न में जिनमें विज्ञापन सेवा चालू है; Google Mobile Ads सॉफ़्टवेयर इसे जोड़ता है): ताकि Google विज्ञापन दिखा सके।</li>
 <li>वाइब्रेशन: मैच के दौरान हैप्टिक फ़ीडबैक।</li>
@@ -373,29 +413,29 @@ section+section{margin-top:72px}
 <li>स्टार्ट-अप पर चलना: डिवाइस रीस्टार्ट होने के बाद तय किए गए रिमाइंडर फिर से शेड्यूल करने के लिए।</li>
 </ul>
 <p>गेम तुम्हारी लोकेशन, कैमरा, माइक्रोफ़ोन, कॉन्टैक्ट या फ़ाइलों तक पहुँच नहीं माँगता।</p>
-<h2>9. शेयरिंग</h2>
-<p>हम तुम्हारा डेटा नहीं बेचते और विज्ञापन या मार्केटिंग के लिए किसी के साथ शेयर नहीं करते। ऑनलाइन मोड में तुम्हारा प्लेयर नाम और ऑनलाइन नतीजे दूसरे खिलाड़ियों को दिखाए जाते हैं (सेक्शन 4)। खरीदारी Google Play के ज़रिए होती है (सेक्शन 5) और इनाम वाले विज्ञापन Google AdMob के ज़रिए (सेक्शन 6); ये सेवाएँ अपना इकट्ठा किया हुआ डेटा Google की प्राइवेसी पॉलिसी के तहत प्रोसेस करती हैं। इसके अलावा, डेटा सिर्फ़ तभी सक्षम अधिकारियों को दिया जा सकता है जब कानून इसकी माँग करे।</p>
-<h2>10. तुम्हारा डेटा मिटाना और तुम्हारे अधिकार</h2>
+<h2>10. शेयरिंग</h2>
+<p>हम तुम्हारा डेटा नहीं बेचते और विज्ञापन या मार्केटिंग के लिए किसी के साथ शेयर नहीं करते। ऑनलाइन मोड में तुम्हारा प्लेयर नाम और ऑनलाइन नतीजे दूसरे खिलाड़ियों को दिखाए जाते हैं (सेक्शन 4)। खरीदारी Google Play के ज़रिए होती है (सेक्शन 5), इनाम वाले विज्ञापन Google AdMob के ज़रिए (सेक्शन 6), और साइन-इन और क्लाउड सेव Google Play Games Services के ज़रिए (सेक्शन 7); ये सेवाएँ अपना इकट्ठा किया हुआ डेटा Google की प्राइवेसी पॉलिसी के तहत प्रोसेस करती हैं। इसके अलावा, डेटा सिर्फ़ तभी सक्षम अधिकारियों को दिया जा सकता है जब कानून इसकी माँग करे।</p>
+<h2>11. तुम्हारा डेटा मिटाना और तुम्हारे अधिकार</h2>
 <ul>
 <li>डिवाइस पर मौजूद सब कुछ: गेम अनइंस्टॉल करने से, या Android सेटिंग्स में ऐप का डेटा साफ़ करने से, तुम्हारा करियर सेव, पसंद, यूसेज रिकॉर्ड और ऑनलाइन पहचान तुम्हारे डिवाइस से मिट जाते हैं।</li>
 <li>सिर्फ़ करियर: सेटिंग्स &gt; करियर डिलीट करो।</li>
+<li>क्लाउड सेव: Google Play Games की सेटिंग्स में या अपने Google अकाउंट (myaccount.google.com) में इस गेम का डेटा डिलीट करो। गेम अनइंस्टॉल करने से क्लाउड कॉपी नहीं मिटती।</li>
 <li>ऑनलाइन रिकॉर्ड: तुम ऊपर दिए संपर्क पते पर ऑनलाइन मोड में इस्तेमाल किया जाने वाला अपना प्लेयर नाम लिखकर इसे मिटाने के लिए कह सकते हो। हम तुम्हारा रिकॉर्ड ढूँढकर उसे मिटा देंगे।</li>
 </ul>
-<p>तुम जहाँ रहते हो वहाँ के कानून के अनुसार (उदाहरण के लिए GDPR और तुर्की का KVKK), तुम्हें अपने डेटा तक पहुँचने, उसे सुधारने या मिटाने की माँग करने और उसकी प्रोसेसिंग पर आपत्ति करने का अधिकार है। इन अधिकारों का इस्तेमाल करने के लिए उसी पते पर लिखो। Google Play और Google AdMob के पास रखे डेटा के लिए तुम Google से संपर्क कर सकते हो (myaccount.google.com)।</p>
-<h2>11. बच्चे</h2>
+<p>तुम जहाँ रहते हो वहाँ के कानून के अनुसार (उदाहरण के लिए GDPR और तुर्की का KVKK), तुम्हें अपने डेटा तक पहुँचने, उसे सुधारने या मिटाने की माँग करने और उसकी प्रोसेसिंग पर आपत्ति करने का अधिकार है। इन अधिकारों का इस्तेमाल करने के लिए उसी पते पर लिखो। Google Play, Google AdMob और Google Play Games के पास रखे डेटा के लिए तुम Google से संपर्क कर सकते हो (myaccount.google.com)।</p>
+<h2>12. बच्चे</h2>
 <p>गेम जानबूझकर बच्चों से निजी डेटा इकट्ठा नहीं करता। अगर तुम्हें लगता है कि किसी बच्चे ने ऑनलाइन मोड में निजी जानकारी वाला प्लेयर नाम इस्तेमाल किया है, तो हमें लिखो और हम वह रिकॉर्ड मिटा देंगे।</p>
-<h2>12. सुरक्षा</h2>
+<h2>13. सुरक्षा</h2>
 <p>डिवाइस पर डेटा ऐप के प्राइवेट स्टोरेज में रखा जाता है, जिस तक दूसरे ऐप नहीं पहुँच सकते। ऑनलाइन सर्वर पर तुम्हारे गुप्त टोकन का सिर्फ़ हैश स्टोर किया जाता है।</p>
-<h2>13. ऐसे फ़ीचर जो अभी मौजूद नहीं हैं, पर प्लान किए गए हैं</h2>
+<h2>14. ऐसे फ़ीचर जो अभी मौजूद नहीं हैं, पर प्लान किए गए हैं</h2>
 <p>नीचे दी गई चीज़ें आज गेम में मौजूद नहीं हैं। इनमें से किसी को भी जोड़ने से पहले यह पॉलिसी अपडेट की जाएगी और, जहाँ ज़रूरी हो, तुमसे दोबारा इजाज़त माँगी जाएगी।</p>
 <ul>
 <li>अभी मौजूद नहीं: Firebase Analytics और Crashlytics (Google)। जुड़ने के बाद, अगर तुमने इजाज़त दी है, तो सेक्शन 3 में बताए गए गुमनाम यूसेज और एरर रिकॉर्ड Google के सर्वर पर भेजे जाएँगे।</li>
-<li>अभी मौजूद नहीं: Google Play Games से साइन-इन। जुड़ने के बाद, तुम्हारा Play Games डिस्प्ले नाम तुम्हारे प्लेयर नाम के रूप में इस्तेमाल किया जा सकता है।</li>
 <li>अभी मौजूद नहीं: खरीदारी की सर्वर पर जाँच। जुड़ने के बाद, उस जाँच के लिए परचेज़ टोकन गेम के सर्वर और Google Play पर भेजा जाएगा।</li>
 </ul>
-<h2>14. बदलाव</h2>
+<h2>15. बदलाव</h2>
 <p>अगर यह पॉलिसी बदलती है, तो लागू होने की तारीख अपडेट की जाती है और नया टेक्स्ट गेम में सेटिंग्स &gt; प्राइवेसी पॉलिसी में प्रकाशित किया जाता है।</p>
-<h2>15. संपर्क</h2>
+<h2>16. संपर्क</h2>
 <p>Eazilo!</p>
 <p><a href="mailto:eazilodevp@gmail.com">eazilodevp@gmail.com</a></p>
 </section>
@@ -408,14 +448,14 @@ section+section{margin-top:72px}
 <h2>1. En resumen</h2>
 <ul>
 <li>Para jugar no necesitas crear una cuenta ni dar una dirección de correo electrónico o un número de teléfono.</li>
-<li>El juego no contiene software de análisis ni de seguimiento de terceros (SDK). Solo contiene dos componentes de Google: Google Play Billing para las compras con dinero real y Google AdMob para los anuncios con recompensa opcionales (secciones 5 y 6).</li>
-<li>Tu partida guardada de carrera y tus ajustes se guardan en tu dispositivo.</li>
+<li>El juego no contiene software de análisis ni de seguimiento de terceros (SDK). Solo contiene estos componentes de Google: Google Play Billing para las compras con dinero real, Google AdMob para los anuncios con recompensa opcionales y Google Play Games Services para el inicio de sesión y el guardado en la nube opcionales (secciones 5, 6 y 7).</li>
+<li>Tu partida guardada de carrera y tus ajustes se guardan en tu dispositivo. Si has iniciado sesión en Google Play Games, también se guarda una copia de la partida en tu propia cuenta de Google (sección 7).</li>
 <li>Los registros de uso anónimos solo se guardan si tú lo permites, permanecen en tu dispositivo y hoy no se envían a ningún sitio.</li>
-<li>Los datos solo salen de tu dispositivo en estos casos: cuando abres tú mismo el modo online (al servidor online del juego), cuando haces una compra (a Google Play) y cuando aparece en pantalla una oferta de anuncio o ves un anuncio (a Google AdMob).</li>
+<li>Los datos solo salen de tu dispositivo en estos casos: cuando abres tú mismo el modo online (al servidor online del juego), cuando haces una compra (a Google Play), cuando aparece en pantalla una oferta de anuncio o ves un anuncio (a Google AdMob) y mientras tienes iniciada la sesión en Google Play Games (tu partida guardada, a Juegos guardados de tu cuenta de Google).</li>
 <li>No vendemos ni alquilamos tus datos, y no los compartimos con nadie con fines publicitarios.</li>
 </ul>
 <h2>2. Datos guardados en tu dispositivo</h2>
-<p>Partida guardada de carrera: tu nombre de jugador (si escribiste uno; si no, el nombre del personaje que elegiste), el personaje y el aspecto que elegiste, tu progreso (nivel, liga, árbol de habilidades, colección, dinero del juego), tus estadísticas de partidos y tus ajustes. Esta partida guardada se conserva en el almacenamiento privado de la propia aplicación y no se nos envía.</p>
+<p>Partida guardada de carrera: tu nombre de jugador (si escribiste uno; si no, el nombre del personaje que elegiste), el personaje y el aspecto que elegiste, tu progreso (nivel, liga, árbol de habilidades, colección, dinero del juego), tus estadísticas de partidos y tus ajustes. Esta partida guardada se conserva en el almacenamiento privado de la propia aplicación y no se nos envía. Si has iniciado sesión en Google Play Games, se guarda una copia en tu cuenta de Google (sección 7).</p>
 <p>Preferencias: idioma, sonido, tu elección sobre compartir datos y tus preferencias de notificaciones.</p>
 <p>Identidad online: la primera vez que abres el modo online, se generan un identificador aleatorio y un token secreto, que se guardan en tu dispositivo (consulta la sección 4).</p>
 <p>Registro de compras: por cada compra con dinero real que hagas, el token de compra de Google Play y el momento en que se concedió se guardan dentro de tu partida guardada de carrera, para que la misma compra nunca se conceda dos veces (consulta la sección 5).</p>
@@ -440,7 +480,7 @@ section+section{margin-top:72px}
 <ul>
 <li>Google Play cobra y procesa el pago. Los datos de tu tarjeta o de pago nunca llegan al juego; nosotros no los vemos.</li>
 <li>El juego solo recibe de Google Play lo siguiente: el ID de producto, el token de compra, el número de pedido, el momento de la compra, la cantidad y el estado (completada o pendiente).</li>
-<li>El token de compra y el momento en que se concedió se guardan en la partida guardada de carrera de tu dispositivo para evitar que la misma compra se conceda dos veces. Esta información no se nos envía ni a nosotros ni al servidor online del juego.</li>
+<li>El token de compra y el momento en que se concedió se guardan en la partida guardada de carrera de tu dispositivo para evitar que la misma compra se conceda dos veces. Esta información no se nos envía ni a nosotros ni al servidor online del juego; si usas el guardado en la nube, forma parte de la copia guardada en tu cuenta de Google (sección 7).</li>
 <li>El juego lee de Google Play el país de facturación de tu cuenta de Google Play. Solo se usa en tu dispositivo, para decidir si se ofrecen sobres de cartas de pago en ese país (por ejemplo, los sobres de pago no se muestran en Bélgica ni en los Países Bajos); no se guarda ni se envía.</li>
 <li>Los artículos permanentes (personajes, equipamiento) se restauran a partir de tu lista de compras de Google Play cuando vuelves a instalar el juego. También puedes solicitarlo en Ajustes &gt; Compras &gt; Restaurar.</li>
 </ul>
@@ -455,11 +495,21 @@ section+section{margin-top:72px}
 <li>En las regiones donde se exige el consentimiento, puedes cambiar tu elección de consentimiento para anuncios en cualquier momento en Ajustes &gt; Compras &gt; Privacidad de anuncios. Puedes restablecer o eliminar tu ID de publicidad en los ajustes de Android.</li>
 </ul>
 <p>Cómo usa Google los datos publicitarios: policies.google.com/technologies/ads.</p>
-<h2>7. Copia de seguridad de Android</h2>
-<p>Si la función de copia de seguridad de Google está activada en tu dispositivo, Android puede hacer una copia de seguridad de los datos de la aplicación (incluida tu partida guardada de carrera y los archivos descritos en las secciones 2 y 3) en tu propia cuenta de Google. Esa copia de seguridad la guarda Google en tu cuenta; nosotros no tenemos acceso a ella. Puedes gestionar la copia de seguridad en los ajustes de Android.</p>
-<h2>8. Permisos</h2>
+<h2>7. Inicio de sesión en Google Play Games y guardado en la nube</h2>
+<p>Si Google Play Games Services está activado en tu versión del juego, el juego inicia tu sesión en Google Play Games automáticamente cuando puede; Google se encarga del inicio de sesión y no se introduce ninguna contraseña en el juego. También puedes conectarte en Ajustes &gt; Play Games. Siempre puedes jugar sin iniciar sesión; en ese caso, no ocurre nada de lo descrito en esta sección.</p>
 <ul>
-<li>Internet: se usa para el modo online y los anuncios con recompensa.</li>
+<li>De Google Play Games el juego recibe tu nombre visible de Play Games (gamer tag). Si no has escrito tú mismo un nombre de jugador, se usa como tu nombre de jugador.</li>
+<li>Mientras tienes la sesión iniciada, se escribe una copia de tu partida guardada en Juegos guardados (Saved Games) de tu propia cuenta de Google: después de los partidos, cuando vuelves al lobby y cuando el juego pasa a segundo plano (fuera de esos momentos, como máximo una vez cada dos minutos). La copia contiene todo lo que hay en tu partida guardada de carrera (sección 2): nombre de jugador, personaje, progreso, colección, dinero del juego, ajustes, el registro de compras con los tokens de compra de Google Play (sección 5) y tu identificador online con su token secreto (sección 4). Se guarda comprimida, con una breve descripción (nivel y número de partidos) y un valor de progreso.</li>
+<li>Cuando juegas en otro dispositivo con la misma cuenta de Google, el juego lee esta copia. Si tiene más progreso que la partida guardada de ese dispositivo, la sustituye; si no se pueden comparar, el juego te pregunta cuál quieres conservar. La copia sustituida se queda en el dispositivo. Se conservan los artículos desbloqueados y las compras registradas en cualquiera de los dos lados.</li>
+<li>Si borras tu carrera mientras tienes la sesión iniciada, la copia en la nube se sustituye por una marca de &quot;borrada&quot; que solo conserva tu colección y tu identidad online, para que la carrera borrada no vuelva a aparecer en otro dispositivo.</li>
+<li>La copia en la nube la guarda Google en tu cuenta de Google. Nosotros (el desarrollador) no tenemos acceso a ella y no se envía al servidor online del juego.</li>
+<li>La forma en que Google trata los datos de Play Games se rige por la política de privacidad de Google (policies.google.com/privacy).</li>
+</ul>
+<h2>8. Copia de seguridad de Android</h2>
+<p>Si la función de copia de seguridad de Google está activada en tu dispositivo, Android puede hacer una copia de seguridad de los datos de la aplicación (incluida tu partida guardada de carrera y los archivos descritos en las secciones 2 y 3) en tu propia cuenta de Google. Esa copia de seguridad la guarda Google en tu cuenta; nosotros no tenemos acceso a ella. Puedes gestionar la copia de seguridad en los ajustes de Android.</p>
+<h2>9. Permisos</h2>
+<ul>
+<li>Internet: se usa para el modo online, los anuncios con recompensa y el guardado en la nube de Play Games.</li>
 <li>Google Play Billing: para las compras con dinero real.</li>
 <li>ID de publicidad (solo en versiones con el servicio de anuncios activado; lo añade el software Google Mobile Ads): para que Google pueda mostrar anuncios.</li>
 <li>Vibración: respuesta háptica durante los partidos.</li>
@@ -468,29 +518,29 @@ section+section{margin-top:72px}
 <li>Ejecución al iniciar: para volver a programar los recordatorios previstos después de que el dispositivo se reinicie.</li>
 </ul>
 <p>El juego no pide acceso a tu ubicación, cámara, micrófono, contactos ni archivos.</p>
-<h2>9. Compartir datos</h2>
-<p>No vendemos tus datos y no los compartimos con nadie con fines publicitarios ni de marketing. En el modo online, tu nombre de jugador y tus resultados online se muestran a otros jugadores (sección 4). Las compras pasan por Google Play (sección 5) y los anuncios con recompensa por Google AdMob (sección 6); estos servicios tratan los datos que recogen conforme a la política de privacidad de Google. Aparte de eso, los datos solo pueden comunicarse a las autoridades competentes cuando la ley lo exija.</p>
-<h2>10. Eliminar tus datos y tus derechos</h2>
+<h2>10. Compartir datos</h2>
+<p>No vendemos tus datos y no los compartimos con nadie con fines publicitarios ni de marketing. En el modo online, tu nombre de jugador y tus resultados online se muestran a otros jugadores (sección 4). Las compras pasan por Google Play (sección 5), los anuncios con recompensa por Google AdMob (sección 6), y el inicio de sesión y el guardado en la nube por Google Play Games Services (sección 7); estos servicios tratan los datos que recogen conforme a la política de privacidad de Google. Aparte de eso, los datos solo pueden comunicarse a las autoridades competentes cuando la ley lo exija.</p>
+<h2>11. Eliminar tus datos y tus derechos</h2>
 <ul>
 <li>Todo lo que hay en el dispositivo: desinstalar el juego, o borrar los datos de la aplicación en los ajustes de Android, elimina de tu dispositivo tu partida guardada de carrera, tus preferencias, los registros de uso y tu identidad online.</li>
 <li>Solo la carrera: Ajustes &gt; Borrar carrera.</li>
+<li>Guardado en la nube: borra los datos de este juego en los ajustes de Google Play Games o en tu cuenta de Google (myaccount.google.com). Desinstalar el juego no borra la copia en la nube.</li>
 <li>Registro online: puedes pedir que se elimine escribiendo a la dirección de contacto indicada arriba con el nombre de jugador que usas en el modo online. Encontraremos tu registro y lo eliminaremos.</li>
 </ul>
-<p>Según la legislación del lugar donde vivas (por ejemplo, el GDPR (RGPD) y la KVKK turca), tienes derecho a acceder a tus datos, a que se rectifiquen o se eliminen y a oponerte a su tratamiento. Para ejercer estos derechos, escribe a la misma dirección. Para los datos que guardan Google Play y Google AdMob, puedes ponerte en contacto con Google (myaccount.google.com).</p>
-<h2>11. Menores</h2>
+<p>Según la legislación del lugar donde vivas (por ejemplo, el GDPR (RGPD) y la KVKK turca), tienes derecho a acceder a tus datos, a que se rectifiquen o se eliminen y a oponerte a su tratamiento. Para ejercer estos derechos, escribe a la misma dirección. Para los datos que guardan Google Play, Google AdMob y Google Play Games, puedes ponerte en contacto con Google (myaccount.google.com).</p>
+<h2>12. Menores</h2>
 <p>El juego no recoge a sabiendas datos personales de menores. Si crees que un menor ha usado en el modo online un nombre de jugador que contiene información personal, escríbenos y eliminaremos el registro.</p>
-<h2>12. Seguridad</h2>
+<h2>13. Seguridad</h2>
 <p>Los datos del dispositivo se guardan en el almacenamiento privado de la aplicación, al que otras aplicaciones no pueden acceder. En el servidor online solo se guarda un hash de tu token secreto.</p>
-<h2>13. Funciones que todavía no existen, pero están previstas</h2>
+<h2>14. Funciones que todavía no existen, pero están previstas</h2>
 <p>Lo siguiente NO está hoy en el juego. Antes de añadir cualquiera de estas funciones, se actualizará esta política y, cuando sea necesario, se te volverá a pedir permiso.</p>
 <ul>
 <li>TODAVÍA NO DISPONIBLE: Firebase Analytics y Crashlytics (Google). Cuando se añadan, y si has dado tu permiso, los registros de uso y de errores anónimos descritos en la sección 3 se enviarán a los servidores de Google.</li>
-<li>TODAVÍA NO DISPONIBLE: Inicio de sesión con Google Play Games. Cuando se añada, tu nombre visible de Play Games podrá usarse como tu nombre de jugador.</li>
 <li>TODAVÍA NO DISPONIBLE: Verificación de las compras en el servidor. Cuando se añada, el token de compra se enviará al servidor del juego y a Google Play para esa verificación.</li>
 </ul>
-<h2>14. Cambios</h2>
+<h2>15. Cambios</h2>
 <p>Si esta política cambia, se actualiza la fecha de entrada en vigor y el nuevo texto se publica en el juego en Ajustes &gt; Política de privacidad.</p>
-<h2>15. Contacto</h2>
+<h2>16. Contacto</h2>
 <p>Eazilo!</p>
 <p><a href="mailto:eazilodevp@gmail.com">eazilodevp@gmail.com</a></p>
 </section>
@@ -503,14 +553,14 @@ section+section{margin-top:72px}
 <h2>1. باختصار</h2>
 <ul>
 <li>لا تحتاج إلى إنشاء حساب أو تقديم عنوان بريد إلكتروني أو رقم هاتف لكي تلعب.</li>
-<li>لا تحتوي اللعبة على أي برامج تحليلات أو تتبّع تابعة لجهات خارجية (SDK). وهي تحتوي فقط على مكوّنين من Google: ‏Google Play Billing لعمليات الشراء بأموال حقيقية، و‏Google AdMob للإعلانات الاختيارية ذات المكافأة (القسمان 5 و6).</li>
-<li>يُحفظ سجل مسيرتك وإعداداتك على جهازك.</li>
+<li>لا تحتوي اللعبة على أي برامج تحليلات أو تتبّع تابعة لجهات خارجية (SDK). وهي تحتوي فقط على مكوّنات Google التالية: ‏Google Play Billing لعمليات الشراء بأموال حقيقية، و‏Google AdMob للإعلانات الاختيارية ذات المكافأة، و‏Google Play Games Services لتسجيل الدخول والحفظ السحابي الاختياريين (الأقسام 5 و6 و7).</li>
+<li>يُحفظ سجل مسيرتك وإعداداتك على جهازك. وإذا كنت مسجّلًا الدخول إلى Google Play Games، تُحفظ أيضًا نسخة من السجل في حسابك الخاص على Google ‏(القسم 7).</li>
 <li>لا تُحفظ سجلات الاستخدام المجهولة إلا إذا سمحت بذلك، وهي تبقى على جهازك ولا تُرسل اليوم إلى أي مكان.</li>
-<li>لا تغادر البيانات جهازك إلا في الحالات التالية: عندما تفتح وضع اللعب عبر الإنترنت بنفسك (إلى خادم اللعبة عبر الإنترنت)، وعندما تُجري عملية شراء (إلى Google Play)، وعندما يظهر عرض إعلاني على الشاشة أو تشاهد إعلانًا (إلى Google AdMob).</li>
+<li>لا تغادر البيانات جهازك إلا في الحالات التالية: عندما تفتح وضع اللعب عبر الإنترنت بنفسك (إلى خادم اللعبة عبر الإنترنت)، وعندما تُجري عملية شراء (إلى Google Play)، وعندما يظهر عرض إعلاني على الشاشة أو تشاهد إعلانًا (إلى Google AdMob)، وطوال مدة تسجيل دخولك إلى Google Play Games ‏(سجلك، إلى الألعاب المحفوظة في حسابك على Google).</li>
 <li>نحن لا نبيع بياناتك ولا نؤجّرها، ولا نشاركها مع أي جهة لأغراض إعلانية.</li>
 </ul>
 <h2>2. البيانات المحفوظة على جهازك</h2>
-<p>سجل المسيرة: اسم اللاعب الخاص بك (إذا كتبته؛ وإلا فاسم الشخصية التي اخترتها)، والشخصية والمظهر اللذان اخترتهما، وتقدّمك (المستوى، والدوري، وشجرة المهارات، والمجموعة، والمال داخل اللعبة)، وإحصاءات مبارياتك، وإعداداتك. يُحفظ هذا السجل في مساحة التخزين الخاصة بالتطبيق ولا يُرسل إلينا.</p>
+<p>سجل المسيرة: اسم اللاعب الخاص بك (إذا كتبته؛ وإلا فاسم الشخصية التي اخترتها)، والشخصية والمظهر اللذان اخترتهما، وتقدّمك (المستوى، والدوري، وشجرة المهارات، والمجموعة، والمال داخل اللعبة)، وإحصاءات مبارياتك، وإعداداتك. يُحفظ هذا السجل في مساحة التخزين الخاصة بالتطبيق ولا يُرسل إلينا. وإذا كنت مسجّلًا الدخول إلى Google Play Games، تُحفظ نسخة منه في حسابك على Google ‏(القسم 7).</p>
 <p>التفضيلات: اللغة، والصوت، وخيارك بشأن مشاركة البيانات، وتفضيلاتك الخاصة بالإشعارات.</p>
 <p>الهوية عبر الإنترنت: عند فتحك وضع اللعب عبر الإنترنت لأول مرة، يُنشأ على جهازك معرّف عشوائي ورمز سري ويُحفظان عليه (انظر القسم 4).</p>
 <p>دفتر المشتريات: لكل عملية شراء تجريها بأموال حقيقية، يُحفظ رمز الشراء من Google Play ووقت منحه داخل سجل مسيرتك، حتى لا تُمنح عملية الشراء نفسها مرتين أبدًا (انظر القسم 5).</p>
@@ -535,7 +585,7 @@ section+section{margin-top:72px}
 <ul>
 <li>يتولّى Google Play استلام الدفعة ومعالجتها. لا تصل تفاصيل بطاقتك أو الدفع إلى اللعبة أبدًا؛ ونحن لا نراها.</li>
 <li>لا تتلقى اللعبة من Google Play سوى ما يلي: معرّف المنتج، ورمز الشراء، ورقم الطلب، ووقت الشراء، والكمية، والحالة (مكتمل أو قيد الانتظار).</li>
-<li>يُحفظ رمز الشراء ووقت منحه في سجل المسيرة على جهازك لمنع منح عملية الشراء نفسها مرتين. ولا تُرسل هذه المعلومات إلينا ولا إلى خادم اللعبة عبر الإنترنت.</li>
+<li>يُحفظ رمز الشراء ووقت منحه في سجل المسيرة على جهازك لمنع منح عملية الشراء نفسها مرتين. ولا تُرسل هذه المعلومات إلينا ولا إلى خادم اللعبة عبر الإنترنت؛ وإذا كنت تستخدم الحفظ السحابي، فهي جزء من النسخة المحفوظة في حسابك على Google ‏(القسم 7).</li>
 <li>تقرأ اللعبة بلد الفوترة الخاص بحسابك على Google Play من Google Play. ويُستخدم ذلك على جهازك فقط، لتحديد ما إذا كانت حزم البطاقات المدفوعة تُعرض في ذلك البلد (على سبيل المثال، لا تظهر الحزم المدفوعة في بلجيكا وهولندا)؛ ولا يُحفظ ولا يُرسل.</li>
 <li>تُستعاد العناصر الدائمة (الشخصيات، والمعدّات) من قائمة مشترياتك على Google Play عند إعادة تثبيت اللعبة. ويمكنك أيضًا طلب ذلك من الإعدادات &gt; المشتريات &gt; استعادة.</li>
 </ul>
@@ -550,11 +600,21 @@ section+section{margin-top:72px}
 <li>في المناطق التي تتطلب الموافقة، يمكنك تغيير خيار الموافقة على الإعلانات في أي وقت من الإعدادات &gt; المشتريات &gt; خصوصية الإعلانات. ويمكنك إعادة تعيين معرّفك الإعلاني أو حذفه من إعدادات Android.</li>
 </ul>
 <p>كيف تستخدم Google بيانات الإعلانات: policies.google.com/technologies/ads.</p>
-<h2>7. النسخ الاحتياطي في Android</h2>
-<p>إذا كانت ميزة النسخ الاحتياطي من Google مفعّلة على جهازك، فقد يُجري Android نسخًا احتياطيًا لبيانات التطبيق (بما في ذلك سجل مسيرتك والملفات الموضّحة في القسمين 2 و3) إلى حسابك الخاص على Google. تحتفظ Google بهذه النسخة الاحتياطية في حسابك؛ ولا يمكننا الوصول إليها. يمكنك إدارة النسخ الاحتياطي من إعدادات Android.</p>
-<h2>8. الأذونات</h2>
+<h2>7. تسجيل الدخول إلى Google Play Games والحفظ السحابي</h2>
+<p>إذا كانت Google Play Games Services مفعّلة في إصدار اللعبة الذي لديك، فإن اللعبة تسجّل دخولك إلى Google Play Games تلقائيًا متى أمكنها ذلك؛ وتتولّى Google عملية تسجيل الدخول، ولا تُدخَل أي كلمة مرور في اللعبة. ويمكنك أيضًا الاتصال من الإعدادات &gt; Play Games. يمكنك دائمًا اللعب دون تسجيل الدخول؛ وعندها لا يحدث أي شيء مما يرد في هذا القسم.</p>
 <ul>
-<li>الإنترنت: يُستخدم لوضع اللعب عبر الإنترنت وللإعلانات ذات المكافأة.</li>
+<li>تتلقى اللعبة من Google Play Games اسم العرض الخاص بك في Play Games ‏(اسم اللاعب في Play Games). وإذا لم تكتب اسم لاعب بنفسك، يُستخدم هذا الاسم كاسم اللاعب الخاص بك.</li>
+<li>ما دمت مسجّلًا الدخول، تُكتب نسخة من سجلك في الألعاب المحفوظة (Saved Games) في حسابك الخاص على Google: بعد المباريات، وعند عودتك إلى الردهة، وعندما تنتقل اللعبة إلى الخلفية (وفي غير ذلك مرة واحدة كل دقيقتين كحد أقصى). وتتضمن النسخة كل ما في سجل مسيرتك (القسم 2): اسم اللاعب، والشخصية، والتقدّم، والمجموعة، والمال داخل اللعبة، والإعدادات، ودفتر المشتريات مع رموز الشراء من Google Play ‏(القسم 5)، ومعرّفك عبر الإنترنت مع رمزه السري (القسم 4). وتُحفظ مضغوطة، مع وصف قصير (المستوى وعدد المباريات) وقيمة للتقدّم.</li>
+<li>عندما تلعب على جهاز آخر بحساب Google نفسه، تقرأ اللعبة هذه النسخة. فإذا كان فيها تقدّم أكثر من السجل الموجود على ذلك الجهاز، فإنها تحلّ محلّه؛ وإذا تعذّرت المقارنة بينهما، تسألك اللعبة أيّهما تريد الاحتفاظ به. وتبقى النسخة التي حُلّ محلّها على الجهاز. ويُحتفظ بالعناصر المفتوحة والمشتريات المسجّلة في أيٍّ من الجانبين.</li>
+<li>إذا حذفت مسيرتك وأنت مسجّل الدخول، تُستبدل النسخة السحابية بعلامة &quot;محذوفة&quot; لا تحتفظ إلا بمجموعتك وهويتك عبر الإنترنت، حتى لا تعود المسيرة المحذوفة على جهاز آخر.</li>
+<li>تحتفظ Google بالنسخة السحابية في حسابك على Google. ولا يمكننا (نحن المطوّر) الوصول إليها، ولا تُرسل إلى خادم اللعبة عبر الإنترنت.</li>
+<li>تخضع طريقة معالجة Google لبيانات Play Games لسياسة الخصوصية الخاصة بـ Google ‏(policies.google.com/privacy).</li>
+</ul>
+<h2>8. النسخ الاحتياطي في Android</h2>
+<p>إذا كانت ميزة النسخ الاحتياطي من Google مفعّلة على جهازك، فقد يُجري Android نسخًا احتياطيًا لبيانات التطبيق (بما في ذلك سجل مسيرتك والملفات الموضّحة في القسمين 2 و3) إلى حسابك الخاص على Google. تحتفظ Google بهذه النسخة الاحتياطية في حسابك؛ ولا يمكننا الوصول إليها. يمكنك إدارة النسخ الاحتياطي من إعدادات Android.</p>
+<h2>9. الأذونات</h2>
+<ul>
+<li>الإنترنت: يُستخدم لوضع اللعب عبر الإنترنت وللإعلانات ذات المكافأة وللحفظ السحابي في Play Games.</li>
 <li>Google Play Billing: لعمليات الشراء بأموال حقيقية.</li>
 <li>المعرّف الإعلاني (فقط في الإصدارات التي تكون فيها خدمة الإعلانات مفعّلة؛ ويضيفه برنامج Google Mobile Ads): لكي تتمكن Google من عرض الإعلانات.</li>
 <li>الاهتزاز: ردود فعل لمسية أثناء المباريات.</li>
@@ -563,29 +623,29 @@ section+section{margin-top:72px}
 <li>التشغيل عند بدء التشغيل: لإعادة جدولة التذكيرات المخطط لها بعد إعادة تشغيل الجهاز.</li>
 </ul>
 <p>لا تطلب اللعبة الوصول إلى موقعك أو الكاميرا أو الميكروفون أو جهات الاتصال أو الملفات.</p>
-<h2>9. المشاركة</h2>
-<p>نحن لا نبيع بياناتك ولا نشاركها مع أي جهة لأغراض الإعلان أو التسويق. في وضع اللعب عبر الإنترنت يظهر اسم اللاعب الخاص بك ونتائجك عبر الإنترنت للاعبين الآخرين (القسم 4). تتم عمليات الشراء عبر Google Play ‏(القسم 5)، والإعلانات ذات المكافأة عبر Google AdMob ‏(القسم 6)؛ وتعالج هذه الخدمات البيانات التي تجمعها وفقًا لسياسة الخصوصية الخاصة بـ Google. وفيما عدا ذلك، لا يجوز الإفصاح عن البيانات للسلطات المختصة إلا حين يقتضي القانون ذلك.</p>
-<h2>10. حذف بياناتك وحقوقك</h2>
+<h2>10. المشاركة</h2>
+<p>نحن لا نبيع بياناتك ولا نشاركها مع أي جهة لأغراض الإعلان أو التسويق. في وضع اللعب عبر الإنترنت يظهر اسم اللاعب الخاص بك ونتائجك عبر الإنترنت للاعبين الآخرين (القسم 4). تتم عمليات الشراء عبر Google Play ‏(القسم 5)، والإعلانات ذات المكافأة عبر Google AdMob ‏(القسم 6)، وتسجيل الدخول والحفظ السحابي عبر Google Play Games Services ‏(القسم 7)؛ وتعالج هذه الخدمات البيانات التي تجمعها وفقًا لسياسة الخصوصية الخاصة بـ Google. وفيما عدا ذلك، لا يجوز الإفصاح عن البيانات للسلطات المختصة إلا حين يقتضي القانون ذلك.</p>
+<h2>11. حذف بياناتك وحقوقك</h2>
 <ul>
 <li>كل ما على الجهاز: إلغاء تثبيت اللعبة، أو مسح بيانات التطبيق من إعدادات Android، يحذف من جهازك سجل مسيرتك وتفضيلاتك وسجلات الاستخدام وهويتك عبر الإنترنت.</li>
 <li>المسيرة فقط: الإعدادات &gt; حذف المسيرة.</li>
+<li>الحفظ السحابي: احذف بيانات هذه اللعبة من إعدادات Google Play Games أو من حسابك على Google ‏(myaccount.google.com). ولا يؤدي إلغاء تثبيت اللعبة إلى حذف النسخة السحابية.</li>
 <li>السجل عبر الإنترنت: يمكنك طلب حذفه بالكتابة إلى عنوان التواصل المذكور أعلاه مع ذكر اسم اللاعب الذي تستخدمه في وضع اللعب عبر الإنترنت. وسنعثر على سجلك ونحذفه.</li>
 </ul>
-<p>بحسب القانون المعمول به في مكان إقامتك (على سبيل المثال GDPR ‏(اللائحة العامة لحماية البيانات) وقانون KVKK التركي)، يحق لك الوصول إلى بياناتك، وطلب تصحيحها أو حذفها، والاعتراض على معالجتها. ولممارسة هذه الحقوق، اكتب إلى العنوان نفسه. وبالنسبة إلى البيانات التي يحتفظ بها Google Play و‏Google AdMob، يمكنك التواصل مع Google ‏(myaccount.google.com).</p>
-<h2>11. الأطفال</h2>
+<p>بحسب القانون المعمول به في مكان إقامتك (على سبيل المثال GDPR ‏(اللائحة العامة لحماية البيانات) وقانون KVKK التركي)، يحق لك الوصول إلى بياناتك، وطلب تصحيحها أو حذفها، والاعتراض على معالجتها. ولممارسة هذه الحقوق، اكتب إلى العنوان نفسه. وبالنسبة إلى البيانات التي يحتفظ بها Google Play و‏Google AdMob و‏Google Play Games، يمكنك التواصل مع Google ‏(myaccount.google.com).</p>
+<h2>12. الأطفال</h2>
 <p>لا تجمع اللعبة عن علم بيانات شخصية من الأطفال. إذا كنت تعتقد أن طفلًا قد استخدم في وضع اللعب عبر الإنترنت اسم لاعب يحتوي على معلومات شخصية، فاكتب إلينا وسنحذف السجل.</p>
-<h2>12. الأمان</h2>
+<h2>13. الأمان</h2>
 <p>تُحفظ البيانات على الجهاز في مساحة التخزين الخاصة بالتطبيق، التي لا يمكن للتطبيقات الأخرى الوصول إليها. وعلى الخادم عبر الإنترنت لا يُحفظ سوى تجزئة لرمزك السري.</p>
-<h2>13. ميزات غير موجودة بعد ولكنها مخطط لها</h2>
+<h2>14. ميزات غير موجودة بعد ولكنها مخطط لها</h2>
 <p>العناصر التالية غير موجودة في اللعبة اليوم. وقبل إضافة أيٍّ منها، ستُحدَّث هذه السياسة، وسيُطلب منك الإذن مرة أخرى حيثما كان ذلك مطلوبًا.</p>
 <ul>
 <li>غير موجودة بعد: Firebase Analytics و‏Crashlytics ‏(Google). عند إضافتها، وإذا كنت قد منحت الإذن، ستُرسل سجلات الاستخدام والأخطاء المجهولة الموضّحة في القسم 3 إلى خوادم Google.</li>
-<li>غير موجودة بعد: تسجيل الدخول عبر Google Play Games. عند إضافته، قد يُستخدم اسم العرض الخاص بك في Play Games كاسم اللاعب الخاص بك.</li>
 <li>غير موجودة بعد: التحقق من المشتريات على الخادم. عند إضافته، سيُرسل رمز الشراء إلى خادم اللعبة وإلى Google Play لإجراء هذا التحقق.</li>
 </ul>
-<h2>14. التغييرات</h2>
+<h2>15. التغييرات</h2>
 <p>إذا تغيّرت هذه السياسة، يُحدَّث تاريخ السريان ويُنشر النص الجديد داخل اللعبة في الإعدادات &gt; سياسة الخصوصية.</p>
-<h2>15. التواصل</h2>
+<h2>16. التواصل</h2>
 <p>Eazilo!</p>
 <p><a href="mailto:eazilodevp@gmail.com">eazilodevp@gmail.com</a></p>
 </section>
@@ -598,14 +658,14 @@ section+section{margin-top:72px}
 <h2>1. En bref</h2>
 <ul>
 <li>Tu n’as pas besoin de créer un compte ni de donner une adresse e-mail ou un numéro de téléphone pour jouer.</li>
-<li>Le jeu ne contient aucun logiciel d’analyse ou de suivi tiers (SDK). Il contient seulement deux composants Google : Google Play Billing pour les achats en argent réel et Google AdMob pour les publicités récompensées facultatives (sections 5 et 6).</li>
-<li>Ta sauvegarde de carrière et tes réglages sont conservés sur ton appareil.</li>
+<li>Le jeu ne contient aucun logiciel d’analyse ou de suivi tiers (SDK). Il contient seulement ces composants Google : Google Play Billing pour les achats en argent réel, Google AdMob pour les publicités récompensées facultatives et Google Play Games Services pour la connexion et la sauvegarde dans le cloud facultatives (sections 5, 6 et 7).</li>
+<li>Ta sauvegarde de carrière et tes réglages sont conservés sur ton appareil. Si tu es connecté à Google Play Games, une copie de la sauvegarde est aussi conservée dans ton propre compte Google (section 7).</li>
 <li>Les journaux d’utilisation anonymes ne sont conservés que si tu l’autorises, restent sur ton appareil et ne sont aujourd’hui envoyés nulle part.</li>
-<li>Les données ne quittent ton appareil que dans ces cas : quand tu ouvres toi-même le mode en ligne (vers le serveur en ligne du jeu), quand tu fais un achat (vers Google Play) et quand une offre de publicité apparaît à l’écran ou que tu regardes une publicité (vers Google AdMob).</li>
+<li>Les données ne quittent ton appareil que dans ces cas : quand tu ouvres toi-même le mode en ligne (vers le serveur en ligne du jeu), quand tu fais un achat (vers Google Play), quand une offre de publicité apparaît à l’écran ou que tu regardes une publicité (vers Google AdMob), et tant que tu es connecté à Google Play Games (ta sauvegarde, vers les Jeux sauvegardés de ton compte Google).</li>
 <li>Nous ne vendons ni ne louons tes données, et nous ne les partageons avec personne à des fins publicitaires.</li>
 </ul>
 <h2>2. Données conservées sur ton appareil</h2>
-<p>Sauvegarde de carrière : ton nom de joueur (si tu en as saisi un ; sinon le nom du personnage que tu as choisi), le personnage et l’apparence que tu as choisis, ta progression (niveau, ligue, arbre de compétences, collection, argent du jeu), tes statistiques de match et tes réglages. Cette sauvegarde est conservée dans le stockage privé de l’application elle-même et ne nous est pas envoyée.</p>
+<p>Sauvegarde de carrière : ton nom de joueur (si tu en as saisi un ; sinon le nom du personnage que tu as choisi), le personnage et l’apparence que tu as choisis, ta progression (niveau, ligue, arbre de compétences, collection, argent du jeu), tes statistiques de match et tes réglages. Cette sauvegarde est conservée dans le stockage privé de l’application elle-même et ne nous est pas envoyée. Si tu es connecté à Google Play Games, une copie est conservée dans ton compte Google (section 7).</p>
 <p>Préférences : langue, son, ton choix concernant le partage de données et tes préférences de notifications.</p>
 <p>Identité en ligne : la première fois que tu ouvres le mode en ligne, un identifiant aléatoire et un jeton secret sont générés et stockés sur ton appareil (voir section 4).</p>
 <p>Registre des achats : pour chaque achat en argent réel que tu fais, le jeton d’achat Google Play et l’heure à laquelle il a été attribué sont conservés dans ta sauvegarde de carrière, afin que le même achat ne soit jamais attribué deux fois (voir section 5).</p>
@@ -630,7 +690,7 @@ section+section{margin-top:72px}
 <ul>
 <li>Google Play encaisse et traite le paiement. Les informations de ta carte ou de paiement ne parviennent jamais au jeu ; nous ne les voyons pas.</li>
 <li>Le jeu reçoit uniquement les éléments suivants de Google Play : l’ID du produit, le jeton d’achat, le numéro de commande, l’heure de l’achat, la quantité et le statut (terminé ou en attente).</li>
-<li>Le jeton d’achat et l’heure à laquelle il a été attribué sont conservés dans la sauvegarde de carrière sur ton appareil pour éviter que le même achat soit attribué deux fois. Ces informations ne sont envoyées ni à nous ni au serveur en ligne du jeu.</li>
+<li>Le jeton d’achat et l’heure à laquelle il a été attribué sont conservés dans la sauvegarde de carrière sur ton appareil pour éviter que le même achat soit attribué deux fois. Ces informations ne sont envoyées ni à nous ni au serveur en ligne du jeu ; si tu utilises la sauvegarde dans le cloud, elles font partie de la copie conservée dans ton compte Google (section 7).</li>
 <li>Le jeu lit auprès de Google Play le pays de facturation de ton compte Google Play. Il est utilisé uniquement sur ton appareil, pour décider si des paquets de cartes payants sont proposés dans ce pays (par exemple, les paquets payants ne sont pas affichés en Belgique et aux Pays-Bas) ; il n’est ni stocké ni envoyé.</li>
 <li>Les articles permanents (personnages, équipement) sont restaurés à partir de ta liste d’achats Google Play lorsque tu réinstalles le jeu. Tu peux aussi le demander dans Réglages &gt; Achats &gt; Restaurer.</li>
 </ul>
@@ -645,11 +705,21 @@ section+section{margin-top:72px}
 <li>Dans les régions où le consentement est requis, tu peux modifier à tout moment ton choix de consentement publicitaire dans Réglages &gt; Achats &gt; Confidentialité des pubs. Tu peux réinitialiser ou supprimer ton identifiant publicitaire dans les paramètres Android.</li>
 </ul>
 <p>Comment Google utilise les données publicitaires : policies.google.com/technologies/ads.</p>
-<h2>7. Sauvegarde Android</h2>
-<p>Si la fonction de sauvegarde de Google est activée sur ton appareil, Android peut sauvegarder les données de l’application (y compris ta sauvegarde de carrière et les fichiers décrits dans les sections 2 et 3) sur ton propre compte Google. Cette sauvegarde est conservée par Google dans ton compte ; nous n’y avons pas accès. Tu peux gérer la sauvegarde dans les paramètres Android.</p>
-<h2>8. Autorisations</h2>
+<h2>7. Connexion à Google Play Games et sauvegarde dans le cloud</h2>
+<p>Si Google Play Games Services est activé dans ta version du jeu, le jeu te connecte automatiquement à Google Play Games quand c’est possible ; c’est Google qui gère la connexion, et aucun mot de passe n’est saisi dans le jeu. Tu peux aussi te connecter dans Réglages &gt; Play Games. Tu peux toujours jouer sans te connecter ; dans ce cas, rien de ce qui est décrit dans cette section ne se produit.</p>
 <ul>
-<li>Internet : utilisé pour le mode en ligne et les publicités récompensées.</li>
+<li>Le jeu reçoit de Google Play Games ton nom d’affichage Play Games (gamer tag). Si tu n’as pas saisi toi-même de nom de joueur, il est utilisé comme nom de joueur.</li>
+<li>Tant que tu es connecté, une copie de ta sauvegarde est écrite dans les Jeux sauvegardés (Saved Games) de ton propre compte Google : après les matchs, quand tu reviens au lobby et quand le jeu passe en arrière-plan (en dehors de ces moments, au maximum une fois toutes les deux minutes). La copie contient tout ce qui se trouve dans ta sauvegarde de carrière (section 2) : nom de joueur, personnage, progression, collection, argent du jeu, réglages, le registre des achats avec les jetons d’achat Google Play (section 5) et ton identifiant en ligne avec son jeton secret (section 4). Elle est stockée sous forme compressée, avec une courte description (niveau et nombre de matchs) et une valeur de progression.</li>
+<li>Quand tu joues sur un autre appareil avec le même compte Google, le jeu lit cette copie. Si elle contient plus de progression que la sauvegarde de cet appareil, elle la remplace ; si les deux ne peuvent pas être comparées, le jeu te demande laquelle garder. La copie remplacée reste sur l’appareil. Les articles débloqués et les achats enregistrés d’un côté comme de l’autre sont conservés.</li>
+<li>Si tu supprimes ta carrière alors que tu es connecté, la copie dans le cloud est remplacée par un marqueur « supprimée » qui ne conserve que ta collection et ton identité en ligne, afin que la carrière supprimée ne revienne pas sur un autre appareil.</li>
+<li>La copie dans le cloud est conservée par Google dans ton compte Google. Nous (le développeur) n’y avons pas accès, et elle n’est pas envoyée au serveur en ligne du jeu.</li>
+<li>La manière dont Google traite les données Play Games est régie par la politique de confidentialité de Google (policies.google.com/privacy).</li>
+</ul>
+<h2>8. Sauvegarde Android</h2>
+<p>Si la fonction de sauvegarde de Google est activée sur ton appareil, Android peut sauvegarder les données de l’application (y compris ta sauvegarde de carrière et les fichiers décrits dans les sections 2 et 3) sur ton propre compte Google. Cette sauvegarde est conservée par Google dans ton compte ; nous n’y avons pas accès. Tu peux gérer la sauvegarde dans les paramètres Android.</p>
+<h2>9. Autorisations</h2>
+<ul>
+<li>Internet : utilisé pour le mode en ligne, les publicités récompensées et la sauvegarde dans le cloud Play Games.</li>
 <li>Google Play Billing : pour les achats en argent réel.</li>
 <li>Identifiant publicitaire (uniquement dans les versions où le service publicitaire est activé ; ajouté par le logiciel Google Mobile Ads) : pour que Google puisse afficher des publicités.</li>
 <li>Vibration : retour haptique pendant les matchs.</li>
@@ -658,29 +728,29 @@ section+section{margin-top:72px}
 <li>Exécution au démarrage : pour reprogrammer les rappels prévus après le redémarrage de l’appareil.</li>
 </ul>
 <p>Le jeu ne demande pas l’accès à ta localisation, à ton appareil photo, à ton micro, à tes contacts ni à tes fichiers.</p>
-<h2>9. Partage</h2>
-<p>Nous ne vendons pas tes données et ne les partageons avec personne à des fins publicitaires ou marketing. En mode en ligne, ton nom de joueur et tes résultats en ligne sont affichés aux autres joueurs (section 4). Les achats passent par Google Play (section 5) et les publicités récompensées par Google AdMob (section 6) ; ces services traitent les données qu’ils collectent conformément à la politique de confidentialité de Google. En dehors de cela, les données ne peuvent être communiquées aux autorités compétentes que lorsque la loi l’exige.</p>
-<h2>10. Suppression de tes données et tes droits</h2>
+<h2>10. Partage</h2>
+<p>Nous ne vendons pas tes données et ne les partageons avec personne à des fins publicitaires ou marketing. En mode en ligne, ton nom de joueur et tes résultats en ligne sont affichés aux autres joueurs (section 4). Les achats passent par Google Play (section 5), les publicités récompensées par Google AdMob (section 6), et la connexion et la sauvegarde dans le cloud par Google Play Games Services (section 7) ; ces services traitent les données qu’ils collectent conformément à la politique de confidentialité de Google. En dehors de cela, les données ne peuvent être communiquées aux autorités compétentes que lorsque la loi l’exige.</p>
+<h2>11. Suppression de tes données et tes droits</h2>
 <ul>
 <li>Tout ce qui se trouve sur l’appareil : désinstaller le jeu, ou effacer les données de l’application dans les paramètres Android, supprime de ton appareil ta sauvegarde de carrière, tes préférences, les journaux d’utilisation et ton identité en ligne.</li>
 <li>La carrière uniquement : Réglages &gt; Supprimer la carrière.</li>
+<li>Sauvegarde dans le cloud : supprime les données de ce jeu dans les paramètres de Google Play Games ou dans ton compte Google (myaccount.google.com). Désinstaller le jeu ne supprime pas la copie dans le cloud.</li>
 <li>Profil en ligne : tu peux demander sa suppression en écrivant à l’adresse de contact ci-dessus avec le nom de joueur que tu utilises en mode en ligne. Nous retrouverons ton profil et le supprimerons.</li>
 </ul>
-<p>Selon la loi du pays où tu vis (par exemple le GDPR (RGPD) et la KVKK turque), tu as le droit d’accéder à tes données, de les faire rectifier ou supprimer et de t’opposer à leur traitement. Pour exercer ces droits, écris à la même adresse. Pour les données détenues par Google Play et Google AdMob, tu peux contacter Google (myaccount.google.com).</p>
-<h2>11. Enfants</h2>
+<p>Selon la loi du pays où tu vis (par exemple le GDPR (RGPD) et la KVKK turque), tu as le droit d’accéder à tes données, de les faire rectifier ou supprimer et de t’opposer à leur traitement. Pour exercer ces droits, écris à la même adresse. Pour les données détenues par Google Play, Google AdMob et Google Play Games, tu peux contacter Google (myaccount.google.com).</p>
+<h2>12. Enfants</h2>
 <p>Le jeu ne collecte pas sciemment de données personnelles auprès d’enfants. Si tu penses qu’un enfant a utilisé en mode en ligne un nom de joueur contenant des informations personnelles, écris-nous et nous supprimerons le profil.</p>
-<h2>12. Sécurité</h2>
+<h2>13. Sécurité</h2>
 <p>Les données sur l’appareil sont conservées dans le stockage privé de l’application, auquel les autres applications ne peuvent pas accéder. Sur le serveur en ligne, seul un hachage de ton jeton secret est stocké.</p>
-<h2>13. Fonctionnalités pas encore présentes mais prévues</h2>
+<h2>14. Fonctionnalités pas encore présentes mais prévues</h2>
 <p>Les éléments suivants ne sont PAS dans le jeu aujourd’hui. Avant que l’un d’eux soit ajouté, cette politique sera mise à jour et, si nécessaire, ton autorisation te sera de nouveau demandée.</p>
 <ul>
 <li>PAS ENCORE PRÉSENT : Firebase Analytics et Crashlytics (Google). Une fois ajoutés, et si tu as donné ton autorisation, les journaux d’utilisation et d’erreurs anonymes décrits dans la section 3 seront envoyés aux serveurs de Google.</li>
-<li>PAS ENCORE PRÉSENT : Connexion avec Google Play Games. Une fois ajoutée, ton nom d’affichage Play Games pourra être utilisé comme nom de joueur.</li>
 <li>PAS ENCORE PRÉSENT : Vérification des achats côté serveur. Une fois ajoutée, le jeton d’achat sera envoyé au serveur du jeu et à Google Play pour cette vérification.</li>
 </ul>
-<h2>14. Modifications</h2>
+<h2>15. Modifications</h2>
 <p>Si cette politique change, la date d’entrée en vigueur est mise à jour et le nouveau texte est publié dans le jeu sous Réglages &gt; Politique de confidentialité.</p>
-<h2>15. Contact</h2>
+<h2>16. Contact</h2>
 <p>Eazilo!</p>
 <p><a href="mailto:eazilodevp@gmail.com">eazilodevp@gmail.com</a></p>
 </section>
@@ -693,14 +763,14 @@ section+section{margin-top:72px}
 <h2>1. সংক্ষেপে</h2>
 <ul>
 <li>খেলার জন্য তোমাকে কোনো অ্যাকাউন্ট খুলতে বা ইমেল ঠিকানা বা ফোন নম্বর দিতে হবে না।</li>
-<li>গেমে কোনো থার্ড-পার্টি অ্যানালিটিক্স বা ট্র্যাকিং সফটওয়্যার (SDK) নেই। এতে শুধু দুটি Google কম্পোনেন্ট আছে: আসল টাকায় কেনাকাটার জন্য Google Play Billing এবং ঐচ্ছিক পুরস্কারযুক্ত বিজ্ঞাপনের জন্য Google AdMob (অংশ 5 ও 6)।</li>
-<li>তোমার ক্যারিয়ার সেভ আর সেটিংস তোমার ডিভাইসেই থাকে।</li>
+<li>গেমে কোনো থার্ড-পার্টি অ্যানালিটিক্স বা ট্র্যাকিং সফটওয়্যার (SDK) নেই। এতে শুধু এই Google কম্পোনেন্টগুলো আছে: আসল টাকায় কেনাকাটার জন্য Google Play Billing, ঐচ্ছিক পুরস্কারযুক্ত বিজ্ঞাপনের জন্য Google AdMob, এবং ঐচ্ছিক সাইন-ইন ও ক্লাউড সেভের জন্য Google Play Games Services (অংশ 5, 6 ও 7)।</li>
+<li>তোমার ক্যারিয়ার সেভ আর সেটিংস তোমার ডিভাইসেই থাকে। তুমি Google Play Games-এ সাইন-ইন করা থাকলে সেভের একটি কপি তোমার নিজের Google অ্যাকাউন্টেও রাখা হয় (অংশ 7)।</li>
 <li>বেনামি ব্যবহারের রেকর্ড শুধু তুমি অনুমতি দিলেই রাখা হয়, সেগুলো তোমার ডিভাইসেই থাকে এবং আজ কোথাও পাঠানো হয় না।</li>
-<li>ডেটা তোমার ডিভাইস থেকে শুধু এই ক্ষেত্রগুলোতে বাইরে যায়: যখন তুমি নিজে অনলাইন মোড খোলো (গেমের অনলাইন সার্ভারে), যখন তুমি কোনো কেনাকাটা করো (Google Play-তে), এবং যখন স্ক্রিনে বিজ্ঞাপনের অফার আসে বা তুমি কোনো বিজ্ঞাপন দেখো (Google AdMob-এ)।</li>
+<li>ডেটা তোমার ডিভাইস থেকে শুধু এই ক্ষেত্রগুলোতে বাইরে যায়: যখন তুমি নিজে অনলাইন মোড খোলো (গেমের অনলাইন সার্ভারে), যখন তুমি কোনো কেনাকাটা করো (Google Play-তে), যখন স্ক্রিনে বিজ্ঞাপনের অফার আসে বা তুমি কোনো বিজ্ঞাপন দেখো (Google AdMob-এ), এবং যতক্ষণ তুমি Google Play Games-এ সাইন-ইন করা থাকো (তোমার সেভ, তোমার Google অ্যাকাউন্টের Saved Games-এ)।</li>
 <li>আমরা তোমার ডেটা বিক্রি করি না, ভাড়া দিই না, এবং বিজ্ঞাপনের জন্য কারো সঙ্গে শেয়ার করি না।</li>
 </ul>
 <h2>2. তোমার ডিভাইসে রাখা ডেটা</h2>
-<p>ক্যারিয়ার সেভ: তোমার প্লেয়ার নাম (যদি তুমি লিখে থাকো; না লিখলে তোমার বেছে নেওয়া চরিত্রের নাম), তোমার বেছে নেওয়া চরিত্র ও লুক, তোমার অগ্রগতি (লেভেল, লিগ, স্কিল ট্রি, কালেকশন, গেমের ভেতরের টাকা), তোমার ম্যাচের পরিসংখ্যান এবং তোমার সেটিংস। এই সেভ অ্যাপের নিজস্ব প্রাইভেট স্টোরেজে রাখা হয় এবং আমাদের কাছে পাঠানো হয় না।</p>
+<p>ক্যারিয়ার সেভ: তোমার প্লেয়ার নাম (যদি তুমি লিখে থাকো; না লিখলে তোমার বেছে নেওয়া চরিত্রের নাম), তোমার বেছে নেওয়া চরিত্র ও লুক, তোমার অগ্রগতি (লেভেল, লিগ, স্কিল ট্রি, কালেকশন, গেমের ভেতরের টাকা), তোমার ম্যাচের পরিসংখ্যান এবং তোমার সেটিংস। এই সেভ অ্যাপের নিজস্ব প্রাইভেট স্টোরেজে রাখা হয় এবং আমাদের কাছে পাঠানো হয় না। তুমি Google Play Games-এ সাইন-ইন করা থাকলে এর একটি কপি তোমার Google অ্যাকাউন্টে রাখা হয় (অংশ 7)।</p>
 <p>পছন্দ: ভাষা, সাউন্ড, ডেটা শেয়ারিং নিয়ে তোমার সিদ্ধান্ত এবং নোটিফিকেশন নিয়ে তোমার পছন্দ।</p>
 <p>অনলাইন পরিচয়: তুমি প্রথমবার অনলাইন মোড খুললে তোমার ডিভাইসে একটি র‍্যান্ডম আইডেন্টিফায়ার আর একটি গোপন টোকেন তৈরি হয় এবং সেখানেই সংরক্ষিত থাকে (অংশ 4 দেখো)।</p>
 <p>কেনাকাটার খাতা: আসল টাকায় তোমার করা প্রতিটি কেনাকাটার Google Play পারচেজ টোকেন এবং সেটি দেওয়ার সময় তোমার ক্যারিয়ার সেভের ভেতরে রাখা হয়, যাতে একই কেনাকাটা কখনো দুবার দেওয়া না হয় (অংশ 5 দেখো)।</p>
@@ -725,7 +795,7 @@ section+section{margin-top:72px}
 <ul>
 <li>পেমেন্ট Google Play নেয় এবং প্রসেস করে। তোমার কার্ড বা পেমেন্টের তথ্য কখনো গেমে পৌঁছায় না; আমরা সেগুলো দেখি না।</li>
 <li>গেম Google Play থেকে শুধু এগুলো পায়: প্রোডাক্ট আইডি, পারচেজ টোকেন, অর্ডার নম্বর, কেনার সময়, পরিমাণ এবং অবস্থা (সম্পন্ন বা অপেক্ষমাণ)।</li>
-<li>একই কেনাকাটা যাতে দুবার দেওয়া না হয়, সেজন্য পারচেজ টোকেন এবং সেটি দেওয়ার সময় তোমার ডিভাইসের ক্যারিয়ার সেভে রাখা হয়। এই তথ্য আমাদের কাছে বা গেমের অনলাইন সার্ভারে পাঠানো হয় না।</li>
+<li>একই কেনাকাটা যাতে দুবার দেওয়া না হয়, সেজন্য পারচেজ টোকেন এবং সেটি দেওয়ার সময় তোমার ডিভাইসের ক্যারিয়ার সেভে রাখা হয়। এই তথ্য আমাদের কাছে বা গেমের অনলাইন সার্ভারে পাঠানো হয় না; তুমি ক্লাউড সেভ ব্যবহার করলে এটি তোমার Google অ্যাকাউন্টে রাখা কপির অংশ হয় (অংশ 7)।</li>
 <li>গেম Google Play থেকে তোমার Google Play অ্যাকাউন্টের বিলিং দেশ পড়ে। এটি শুধু তোমার ডিভাইসে ব্যবহার করা হয়, সেই দেশে পেইড কার্ড প্যাক দেওয়া হবে কিনা তা ঠিক করার জন্য (যেমন, বেলজিয়াম ও নেদারল্যান্ডসে পেইড প্যাক দেখানো হয় না); এটি সংরক্ষণ বা পাঠানো হয় না।</li>
 <li>স্থায়ী আইটেম (চরিত্র, গিয়ার) গেম আবার ইনস্টল করলে তোমার Google Play কেনাকাটার তালিকা থেকে ফিরিয়ে আনা হয়। তুমি সেটিংস &gt; কেনাকাটা &gt; রিস্টোর থেকেও এটি চাইতে পারো।</li>
 </ul>
@@ -740,11 +810,21 @@ section+section{margin-top:72px}
 <li>যে অঞ্চলে সম্মতি প্রয়োজন, সেখানে তুমি যেকোনো সময় সেটিংস &gt; কেনাকাটা &gt; বিজ্ঞাপন প্রাইভেসি থেকে বিজ্ঞাপনের সম্মতি নিয়ে তোমার সিদ্ধান্ত বদলাতে পারো। তুমি Android সেটিংস থেকে তোমার বিজ্ঞাপন আইডি রিসেট বা মুছে ফেলতে পারো।</li>
 </ul>
 <p>Google কীভাবে বিজ্ঞাপনের ডেটা ব্যবহার করে: policies.google.com/technologies/ads।</p>
-<h2>7. Android ব্যাকআপ</h2>
-<p>তোমার ডিভাইসে Google-এর ব্যাকআপ ফিচার চালু থাকলে Android অ্যাপের ডেটা (তোমার ক্যারিয়ার সেভ এবং অংশ 2 ও 3-এ বর্ণিত ফাইলসহ) তোমার নিজের Google অ্যাকাউন্টে ব্যাকআপ করতে পারে। সেই ব্যাকআপ Google তোমার অ্যাকাউন্টে রাখে; আমাদের সেখানে কোনো অ্যাক্সেস নেই। তুমি Android সেটিংস থেকে ব্যাকআপ পরিচালনা করতে পারো।</p>
-<h2>8. অনুমতি</h2>
+<h2>7. Google Play Games সাইন-ইন ও ক্লাউড সেভ</h2>
+<p>তোমার গেমের সংস্করণে Google Play Games Services চালু থাকলে, সম্ভব হলেই গেম তোমাকে নিজে থেকে Google Play Games-এ সাইন-ইন করিয়ে দেয়; সাইন-ইন Google সামলায় এবং গেমে কোনো পাসওয়ার্ড দেওয়া হয় না। তুমি সেটিংস &gt; Play Games থেকেও কানেক্ট করতে পারো। সাইন-ইন না করেও তুমি সবসময় খেলতে পারো; তখন এই অংশে বর্ণিত কিছুই ঘটে না।</p>
 <ul>
-<li>ইন্টারনেট: অনলাইন মোড এবং পুরস্কারযুক্ত বিজ্ঞাপনের জন্য ব্যবহার করা হয়।</li>
+<li>গেম Google Play Games থেকে তোমার Play Games ডিসপ্লে নাম (গেমার ট্যাগ) পায়। তুমি নিজে কোনো প্লেয়ার নাম না লিখে থাকলে এটিই তোমার প্লেয়ার নাম হিসেবে ব্যবহার করা হয়।</li>
+<li>তুমি সাইন-ইন করা থাকাকালীন তোমার সেভের একটি কপি তোমার নিজের Google অ্যাকাউন্টের Saved Games-এ লেখা হয়: ম্যাচের পরে, তুমি লবিতে ফিরলে এবং গেম ব্যাকগ্রাউন্ডে গেলে (এর বাইরে সর্বোচ্চ প্রতি দুই মিনিটে একবার)। কপিতে তোমার ক্যারিয়ার সেভের সবকিছু থাকে (অংশ 2): প্লেয়ার নাম, চরিত্র, অগ্রগতি, কালেকশন, গেমের ভেতরের টাকা, সেটিংস, Google Play পারচেজ টোকেনসহ কেনাকাটার খাতা (অংশ 5), এবং গোপন টোকেনসহ তোমার অনলাইন আইডেন্টিফায়ার (অংশ 4)। এটি সংকুচিত অবস্থায়, একটি ছোট বিবরণ (লেভেল ও ম্যাচের সংখ্যা) এবং একটি অগ্রগতির মান সহ রাখা হয়।</li>
+<li>একই Google অ্যাকাউন্ট দিয়ে অন্য কোনো ডিভাইসে খেললে গেম এই কপিটি পড়ে। এতে যদি সেই ডিভাইসের সেভের চেয়ে বেশি অগ্রগতি থাকে, তাহলে এটি সেটির জায়গা নেয়; দুটির তুলনা করা না গেলে গেম তোমাকে জিজ্ঞেস করে কোনটি রাখবে। যে কপির জায়গা নেওয়া হলো, সেটি ডিভাইসেই থেকে যায়। যেকোনো এক দিকে আনলক হওয়া আইটেম ও রেকর্ড হওয়া কেনাকাটা রক্ষা করা হয়।</li>
+<li>সাইন-ইন করা অবস্থায় তুমি তোমার ক্যারিয়ার মুছে ফেললে ক্লাউডের কপির জায়গায় একটি &quot;মুছে ফেলা হয়েছে&quot; চিহ্ন রাখা হয়, যাতে শুধু তোমার কালেকশন আর অনলাইন পরিচয় থাকে; ফলে মুছে ফেলা ক্যারিয়ার অন্য ডিভাইসে ফিরে আসে না।</li>
+<li>ক্লাউডের কপি Google তোমার Google অ্যাকাউন্টে রাখে। আমাদের (ডেভেলপারের) সেখানে কোনো অ্যাক্সেস নেই, এবং এটি গেমের অনলাইন সার্ভারে পাঠানো হয় না।</li>
+<li>Google কীভাবে Play Games-এর ডেটা প্রসেস করে, তা Google-এর প্রাইভেসি পলিসি (policies.google.com/privacy) অনুযায়ী পরিচালিত হয়।</li>
+</ul>
+<h2>8. Android ব্যাকআপ</h2>
+<p>তোমার ডিভাইসে Google-এর ব্যাকআপ ফিচার চালু থাকলে Android অ্যাপের ডেটা (তোমার ক্যারিয়ার সেভ এবং অংশ 2 ও 3-এ বর্ণিত ফাইলসহ) তোমার নিজের Google অ্যাকাউন্টে ব্যাকআপ করতে পারে। সেই ব্যাকআপ Google তোমার অ্যাকাউন্টে রাখে; আমাদের সেখানে কোনো অ্যাক্সেস নেই। তুমি Android সেটিংস থেকে ব্যাকআপ পরিচালনা করতে পারো।</p>
+<h2>9. অনুমতি</h2>
+<ul>
+<li>ইন্টারনেট: অনলাইন মোড, পুরস্কারযুক্ত বিজ্ঞাপন এবং Play Games ক্লাউড সেভের জন্য ব্যবহার করা হয়।</li>
 <li>Google Play Billing: আসল টাকায় কেনাকাটার জন্য।</li>
 <li>বিজ্ঞাপন আইডি (শুধু বিজ্ঞাপন পরিষেবা চালু থাকা সংস্করণে; Google Mobile Ads সফটওয়্যার এটি যোগ করে): যাতে Google বিজ্ঞাপন দেখাতে পারে।</li>
 <li>ভাইব্রেশন: ম্যাচ চলাকালীন হ্যাপটিক ফিডব্যাক।</li>
@@ -753,29 +833,29 @@ section+section{margin-top:72px}
 <li>স্টার্ট-আপে চালু হওয়া: ডিভাইস রিস্টার্ট হওয়ার পর পরিকল্পিত রিমাইন্ডারগুলো আবার নির্ধারণ করার জন্য।</li>
 </ul>
 <p>গেম তোমার লোকেশন, ক্যামেরা, মাইক্রোফোন, কন্টাক্ট বা ফাইলে অ্যাক্সেস চায় না।</p>
-<h2>9. শেয়ারিং</h2>
-<p>আমরা তোমার ডেটা বিক্রি করি না এবং বিজ্ঞাপন বা মার্কেটিংয়ের জন্য কারো সঙ্গে শেয়ার করি না। অনলাইন মোডে তোমার প্লেয়ার নাম ও অনলাইন ফলাফল অন্য খেলোয়াড়দের দেখানো হয় (অংশ 4)। কেনাকাটা Google Play-এর মাধ্যমে হয় (অংশ 5) এবং পুরস্কারযুক্ত বিজ্ঞাপন Google AdMob-এর মাধ্যমে (অংশ 6); এই পরিষেবাগুলো তাদের সংগ্রহ করা ডেটা Google-এর প্রাইভেসি পলিসি অনুযায়ী প্রসেস করে। এর বাইরে, শুধু আইন যেখানে বাধ্য করে সেখানেই ডেটা উপযুক্ত কর্তৃপক্ষের কাছে প্রকাশ করা হতে পারে।</p>
-<h2>10. তোমার ডেটা মুছে ফেলা এবং তোমার অধিকার</h2>
+<h2>10. শেয়ারিং</h2>
+<p>আমরা তোমার ডেটা বিক্রি করি না এবং বিজ্ঞাপন বা মার্কেটিংয়ের জন্য কারো সঙ্গে শেয়ার করি না। অনলাইন মোডে তোমার প্লেয়ার নাম ও অনলাইন ফলাফল অন্য খেলোয়াড়দের দেখানো হয় (অংশ 4)। কেনাকাটা Google Play-এর মাধ্যমে হয় (অংশ 5), পুরস্কারযুক্ত বিজ্ঞাপন Google AdMob-এর মাধ্যমে (অংশ 6), এবং সাইন-ইন ও ক্লাউড সেভ Google Play Games Services-এর মাধ্যমে (অংশ 7); এই পরিষেবাগুলো তাদের সংগ্রহ করা ডেটা Google-এর প্রাইভেসি পলিসি অনুযায়ী প্রসেস করে। এর বাইরে, শুধু আইন যেখানে বাধ্য করে সেখানেই ডেটা উপযুক্ত কর্তৃপক্ষের কাছে প্রকাশ করা হতে পারে।</p>
+<h2>11. তোমার ডেটা মুছে ফেলা এবং তোমার অধিকার</h2>
 <ul>
 <li>ডিভাইসের সবকিছু: গেম আনইনস্টল করলে, বা Android সেটিংস থেকে অ্যাপের ডেটা মুছে ফেললে, তোমার ক্যারিয়ার সেভ, পছন্দ, ব্যবহারের রেকর্ড এবং অনলাইন পরিচয় তোমার ডিভাইস থেকে মুছে যায়।</li>
 <li>শুধু ক্যারিয়ার: সেটিংস &gt; ক্যারিয়ার মুছে ফেলো।</li>
+<li>ক্লাউড সেভ: Google Play Games-এর সেটিংসে বা তোমার Google অ্যাকাউন্টে (myaccount.google.com) এই গেমের ডেটা মুছে ফেলো। গেম আনইনস্টল করলে ক্লাউডের কপি মোছে না।</li>
 <li>অনলাইন রেকর্ড: অনলাইন মোডে তুমি যে প্লেয়ার নাম ব্যবহার করো সেটি লিখে ওপরের যোগাযোগের ঠিকানায় পাঠিয়ে তুমি এটি মুছে ফেলতে বলতে পারো। আমরা তোমার রেকর্ড খুঁজে বের করে মুছে ফেলব।</li>
 </ul>
-<p>তুমি যেখানে থাকো সেখানকার আইন অনুযায়ী (যেমন GDPR এবং তুরস্কের KVKK), তোমার ডেটা দেখার, সেটি সংশোধন বা মুছে ফেলার অনুরোধ করার এবং সেটির প্রসেসিংয়ে আপত্তি জানানোর অধিকার আছে। এই অধিকারগুলো প্রয়োগ করতে একই ঠিকানায় লেখো। Google Play ও Google AdMob-এর কাছে থাকা ডেটার জন্য তুমি Google-এর সঙ্গে যোগাযোগ করতে পারো (myaccount.google.com)।</p>
-<h2>11. শিশু</h2>
+<p>তুমি যেখানে থাকো সেখানকার আইন অনুযায়ী (যেমন GDPR এবং তুরস্কের KVKK), তোমার ডেটা দেখার, সেটি সংশোধন বা মুছে ফেলার অনুরোধ করার এবং সেটির প্রসেসিংয়ে আপত্তি জানানোর অধিকার আছে। এই অধিকারগুলো প্রয়োগ করতে একই ঠিকানায় লেখো। Google Play, Google AdMob ও Google Play Games-এর কাছে থাকা ডেটার জন্য তুমি Google-এর সঙ্গে যোগাযোগ করতে পারো (myaccount.google.com)।</p>
+<h2>12. শিশু</h2>
 <p>গেম জেনেশুনে শিশুদের কাছ থেকে ব্যক্তিগত ডেটা সংগ্রহ করে না। তোমার যদি মনে হয় কোনো শিশু অনলাইন মোডে ব্যক্তিগত তথ্যযুক্ত প্লেয়ার নাম ব্যবহার করেছে, তাহলে আমাদের লেখো, আমরা রেকর্ডটি মুছে ফেলব।</p>
-<h2>12. নিরাপত্তা</h2>
+<h2>13. নিরাপত্তা</h2>
 <p>ডিভাইসের ডেটা অ্যাপের প্রাইভেট স্টোরেজে রাখা হয়, যেখানে অন্য অ্যাপ অ্যাক্সেস করতে পারে না। অনলাইন সার্ভারে তোমার গোপন টোকেনের শুধু একটি হ্যাশ সংরক্ষণ করা হয়।</p>
-<h2>13. যে ফিচারগুলো এখনো নেই কিন্তু পরিকল্পনায় আছে</h2>
+<h2>14. যে ফিচারগুলো এখনো নেই কিন্তু পরিকল্পনায় আছে</h2>
 <p>নিচের বিষয়গুলো আজ গেমে নেই। এগুলোর কোনোটি যোগ করার আগে এই পলিসি আপডেট করা হবে এবং, যেখানে প্রয়োজন, তোমার কাছে আবার অনুমতি চাওয়া হবে।</p>
 <ul>
 <li>এখনো নেই: Firebase Analytics ও Crashlytics (Google)। যোগ হওয়ার পর, তুমি অনুমতি দিয়ে থাকলে, অংশ 3-এ বর্ণিত বেনামি ব্যবহার ও এরর রেকর্ড Google-এর সার্ভারে পাঠানো হবে।</li>
-<li>এখনো নেই: Google Play Games দিয়ে সাইন-ইন। যোগ হওয়ার পর, তোমার Play Games ডিসপ্লে নাম তোমার প্লেয়ার নাম হিসেবে ব্যবহার করা হতে পারে।</li>
 <li>এখনো নেই: সার্ভারে কেনাকাটার যাচাই। যোগ হওয়ার পর, সেই যাচাইয়ের জন্য পারচেজ টোকেন গেমের সার্ভারে এবং Google Play-তে পাঠানো হবে।</li>
 </ul>
-<h2>14. পরিবর্তন</h2>
+<h2>15. পরিবর্তন</h2>
 <p>এই পলিসি বদলালে কার্যকর হওয়ার তারিখ আপডেট করা হয় এবং নতুন লেখা গেমের ভেতরে সেটিংস &gt; প্রাইভেসি পলিসি-তে প্রকাশ করা হয়।</p>
-<h2>15. যোগাযোগ</h2>
+<h2>16. যোগাযোগ</h2>
 <p>Eazilo!</p>
 <p><a href="mailto:eazilodevp@gmail.com">eazilodevp@gmail.com</a></p>
 </section>
@@ -788,14 +868,14 @@ section+section{margin-top:72px}
 <h2>1. Em resumo</h2>
 <ul>
 <li>Você não precisa criar uma conta nem informar um endereço de e-mail ou número de telefone para jogar.</li>
-<li>O jogo não contém nenhum software de análise ou rastreamento de terceiros (SDK). Ele contém apenas dois componentes do Google: o Google Play Billing para compras com dinheiro real e o Google AdMob para anúncios premiados opcionais (seções 5 e 6).</li>
-<li>Seu save de carreira e suas configurações ficam guardados no seu dispositivo.</li>
+<li>O jogo não contém nenhum software de análise ou rastreamento de terceiros (SDK). Ele contém apenas estes componentes do Google: o Google Play Billing para compras com dinheiro real, o Google AdMob para anúncios premiados opcionais e o Google Play Games Services para login e salvamento na nuvem opcionais (seções 5, 6 e 7).</li>
+<li>Seu save de carreira e suas configurações ficam guardados no seu dispositivo. Se você tiver feito login no Google Play Games, uma cópia do save também fica guardada na sua própria conta do Google (seção 7).</li>
 <li>Os registros de uso anônimos só são guardados se você permitir, ficam no seu dispositivo e hoje não são enviados para lugar nenhum.</li>
-<li>Os dados só saem do seu dispositivo nestes casos: quando você mesmo abre o modo online (para o servidor online do jogo), quando você faz uma compra (para o Google Play) e quando uma oferta de anúncio aparece na tela ou você assiste a um anúncio (para o Google AdMob).</li>
+<li>Os dados só saem do seu dispositivo nestes casos: quando você mesmo abre o modo online (para o servidor online do jogo), quando você faz uma compra (para o Google Play), quando uma oferta de anúncio aparece na tela ou você assiste a um anúncio (para o Google AdMob) e enquanto você estiver conectado ao Google Play Games (seu save, para os Jogos salvos da sua conta do Google).</li>
 <li>Não vendemos nem alugamos seus dados, e não os compartilhamos com ninguém para fins de publicidade.</li>
 </ul>
 <h2>2. Dados guardados no seu dispositivo</h2>
-<p>Save de carreira: seu nome de jogador (se você digitou um; caso contrário, o nome do personagem que você escolheu), o personagem e o visual que você escolheu, seu progresso (nível, liga, árvore de habilidades, coleção, dinheiro do jogo), suas estatísticas de partidas e suas configurações. Esse save é guardado no armazenamento privado do próprio app e não é enviado para nós.</p>
+<p>Save de carreira: seu nome de jogador (se você digitou um; caso contrário, o nome do personagem que você escolheu), o personagem e o visual que você escolheu, seu progresso (nível, liga, árvore de habilidades, coleção, dinheiro do jogo), suas estatísticas de partidas e suas configurações. Esse save é guardado no armazenamento privado do próprio app e não é enviado para nós. Se você tiver feito login no Google Play Games, uma cópia fica guardada na sua conta do Google (seção 7).</p>
 <p>Preferências: idioma, som, sua escolha sobre compartilhamento de dados e suas preferências de notificações.</p>
 <p>Identidade online: na primeira vez que você abre o modo online, um identificador aleatório e um token secreto são gerados e armazenados no seu dispositivo (veja a seção 4).</p>
 <p>Registro de compras: para cada compra com dinheiro real que você fizer, o token de compra do Google Play e o momento em que ela foi concedida são guardados dentro do seu save de carreira, para que a mesma compra nunca seja concedida duas vezes (veja a seção 5).</p>
@@ -820,7 +900,7 @@ section+section{margin-top:72px}
 <ul>
 <li>O Google Play recebe e processa o pagamento. Os dados do seu cartão ou de pagamento nunca chegam ao jogo; nós não os vemos.</li>
 <li>O jogo recebe do Google Play apenas o seguinte: o ID do produto, o token de compra, o número do pedido, o momento da compra, a quantidade e o status (concluída ou pendente).</li>
-<li>O token de compra e o momento em que ela foi concedida são guardados no save de carreira no seu dispositivo para evitar que a mesma compra seja concedida duas vezes. Essas informações não são enviadas para nós nem para o servidor online do jogo.</li>
+<li>O token de compra e o momento em que ela foi concedida são guardados no save de carreira no seu dispositivo para evitar que a mesma compra seja concedida duas vezes. Essas informações não são enviadas para nós nem para o servidor online do jogo; se você usar o salvamento na nuvem, elas fazem parte da cópia guardada na sua conta do Google (seção 7).</li>
 <li>O jogo lê no Google Play o país de faturamento da sua conta do Google Play. Essa informação é usada apenas no seu dispositivo, para decidir se pacotes de cartas pagos são oferecidos nesse país (por exemplo, pacotes pagos não são exibidos na Bélgica e na Holanda); ela não é armazenada nem enviada.</li>
 <li>Os itens permanentes (personagens, equipamentos) são restaurados a partir da sua lista de compras do Google Play quando você reinstala o jogo. Você também pode solicitar isso em Configurações &gt; Compras &gt; Restaurar.</li>
 </ul>
@@ -835,11 +915,21 @@ section+section{margin-top:72px}
 <li>Nas regiões onde o consentimento é exigido, você pode mudar sua escolha de consentimento para anúncios a qualquer momento em Configurações &gt; Compras &gt; Privacidade de anúncios. Você pode redefinir ou excluir seu ID de publicidade nas configurações do Android.</li>
 </ul>
 <p>Como o Google usa os dados de anúncios: policies.google.com/technologies/ads.</p>
-<h2>7. Backup do Android</h2>
-<p>Se o recurso de backup do Google estiver ativado no seu dispositivo, o Android pode fazer backup dos dados do app (incluindo seu save de carreira e os arquivos descritos nas seções 2 e 3) na sua própria conta do Google. Esse backup fica guardado pelo Google na sua conta; nós não temos acesso a ele. Você pode gerenciar o backup nas configurações do Android.</p>
-<h2>8. Permissões</h2>
+<h2>7. Login no Google Play Games e salvamento na nuvem</h2>
+<p>Se o Google Play Games Services estiver ativado na sua versão do jogo, o jogo faz seu login no Google Play Games automaticamente quando possível; o login é feito pelo Google, e nenhuma senha é digitada no jogo. Você também pode se conectar em Configurações &gt; Play Games. Você sempre pode jogar sem fazer login; nesse caso, nada do que está descrito nesta seção acontece.</p>
 <ul>
-<li>Internet: usada para o modo online e os anúncios premiados.</li>
+<li>Do Google Play Games, o jogo recebe seu nome de exibição do Play Games (gamer tag). Se você mesmo não tiver digitado um nome de jogador, ele é usado como seu nome de jogador.</li>
+<li>Enquanto você estiver conectado, uma cópia do seu save é gravada nos Jogos salvos (Saved Games) da sua própria conta do Google: depois das partidas, quando você volta ao lobby e quando o jogo vai para segundo plano (fora desses momentos, no máximo uma vez a cada dois minutos). A cópia contém tudo o que está no seu save de carreira (seção 2): nome de jogador, personagem, progresso, coleção, dinheiro do jogo, configurações, o registro de compras com os tokens de compra do Google Play (seção 5) e seu identificador online com o token secreto dele (seção 4). Ela é armazenada de forma compactada, com uma breve descrição (nível e número de partidas) e um valor de progresso.</li>
+<li>Quando você joga em outro dispositivo com a mesma conta do Google, o jogo lê essa cópia. Se ela tiver mais progresso do que o save desse dispositivo, ela o substitui; se os dois não puderem ser comparados, o jogo pergunta qual você quer manter. A cópia substituída continua no dispositivo. Os itens desbloqueados e as compras registradas em qualquer um dos lados são mantidos.</li>
+<li>Se você apagar sua carreira enquanto estiver conectado, a cópia na nuvem é substituída por uma marca de &quot;apagada&quot; que mantém apenas sua coleção e sua identidade online, para que a carreira apagada não volte em outro dispositivo.</li>
+<li>A cópia na nuvem fica guardada pelo Google na sua conta do Google. Nós (o desenvolvedor) não temos acesso a ela, e ela não é enviada ao servidor online do jogo.</li>
+<li>A forma como o Google trata os dados do Play Games é regida pela política de privacidade do Google (policies.google.com/privacy).</li>
+</ul>
+<h2>8. Backup do Android</h2>
+<p>Se o recurso de backup do Google estiver ativado no seu dispositivo, o Android pode fazer backup dos dados do app (incluindo seu save de carreira e os arquivos descritos nas seções 2 e 3) na sua própria conta do Google. Esse backup fica guardado pelo Google na sua conta; nós não temos acesso a ele. Você pode gerenciar o backup nas configurações do Android.</p>
+<h2>9. Permissões</h2>
+<ul>
+<li>Internet: usada para o modo online, os anúncios premiados e o salvamento na nuvem do Play Games.</li>
 <li>Google Play Billing: para compras com dinheiro real.</li>
 <li>ID de publicidade (apenas nas versões com o serviço de anúncios ativado; adicionado pelo software Google Mobile Ads): para que o Google possa exibir anúncios.</li>
 <li>Vibração: resposta tátil durante as partidas.</li>
@@ -848,29 +938,29 @@ section+section{margin-top:72px}
 <li>Execução na inicialização: para reagendar os lembretes planejados depois que o dispositivo é reiniciado.</li>
 </ul>
 <p>O jogo não pede acesso à sua localização, câmera, microfone, contatos ou arquivos.</p>
-<h2>9. Compartilhamento</h2>
-<p>Não vendemos seus dados e não os compartilhamos com ninguém para fins de publicidade ou marketing. No modo online, seu nome de jogador e seus resultados online são exibidos para outros jogadores (seção 4). As compras passam pelo Google Play (seção 5) e os anúncios premiados pelo Google AdMob (seção 6); esses serviços tratam os dados que coletam de acordo com a política de privacidade do Google. Fora isso, os dados só podem ser divulgados às autoridades competentes quando a lei exigir.</p>
-<h2>10. Como apagar seus dados e seus direitos</h2>
+<h2>10. Compartilhamento</h2>
+<p>Não vendemos seus dados e não os compartilhamos com ninguém para fins de publicidade ou marketing. No modo online, seu nome de jogador e seus resultados online são exibidos para outros jogadores (seção 4). As compras passam pelo Google Play (seção 5), os anúncios premiados pelo Google AdMob (seção 6), e o login e o salvamento na nuvem pelo Google Play Games Services (seção 7); esses serviços tratam os dados que coletam de acordo com a política de privacidade do Google. Fora isso, os dados só podem ser divulgados às autoridades competentes quando a lei exigir.</p>
+<h2>11. Como apagar seus dados e seus direitos</h2>
 <ul>
 <li>Tudo no dispositivo: desinstalar o jogo, ou limpar os dados do app nas configurações do Android, apaga do seu dispositivo seu save de carreira, suas preferências, os registros de uso e sua identidade online.</li>
 <li>Só a carreira: Configurações &gt; Apagar carreira.</li>
+<li>Salvamento na nuvem: apague os dados deste jogo nas configurações do Google Play Games ou na sua conta do Google (myaccount.google.com). Desinstalar o jogo não apaga a cópia na nuvem.</li>
 <li>Registro online: você pode pedir para ele ser apagado escrevendo para o endereço de contato acima com o nome de jogador que você usa no modo online. Vamos encontrar seu registro e apagá-lo.</li>
 </ul>
-<p>Dependendo da lei do lugar onde você mora (por exemplo, o GDPR e a KVKK turca), você tem o direito de acessar seus dados, de pedir que sejam corrigidos ou apagados e de se opor ao tratamento deles. Para exercer esses direitos, escreva para o mesmo endereço. Para os dados mantidos pelo Google Play e pelo Google AdMob, você pode entrar em contato com o Google (myaccount.google.com).</p>
-<h2>11. Crianças</h2>
+<p>Dependendo da lei do lugar onde você mora (por exemplo, o GDPR e a KVKK turca), você tem o direito de acessar seus dados, de pedir que sejam corrigidos ou apagados e de se opor ao tratamento deles. Para exercer esses direitos, escreva para o mesmo endereço. Para os dados mantidos pelo Google Play, pelo Google AdMob e pelo Google Play Games, você pode entrar em contato com o Google (myaccount.google.com).</p>
+<h2>12. Crianças</h2>
 <p>O jogo não coleta intencionalmente dados pessoais de crianças. Se você acredita que uma criança usou no modo online um nome de jogador com informações pessoais, escreva para nós e apagaremos o registro.</p>
-<h2>12. Segurança</h2>
+<h2>13. Segurança</h2>
 <p>Os dados no dispositivo ficam no armazenamento privado do app, que outros apps não podem acessar. No servidor online, apenas um hash do seu token secreto é armazenado.</p>
-<h2>13. Recursos que ainda não existem, mas estão planejados</h2>
+<h2>14. Recursos que ainda não existem, mas estão planejados</h2>
 <p>Os itens a seguir NÃO estão no jogo hoje. Antes que qualquer um deles seja adicionado, esta política será atualizada e, quando necessário, sua permissão será solicitada novamente.</p>
 <ul>
 <li>AINDA NÃO DISPONÍVEL: Firebase Analytics e Crashlytics (Google). Quando forem adicionados, e se você tiver dado permissão, os registros de uso e de erros anônimos descritos na seção 3 serão enviados aos servidores do Google.</li>
-<li>AINDA NÃO DISPONÍVEL: Login com o Google Play Games. Quando for adicionado, seu nome de exibição do Play Games poderá ser usado como seu nome de jogador.</li>
 <li>AINDA NÃO DISPONÍVEL: Verificação das compras no servidor. Quando for adicionada, o token de compra será enviado ao servidor do jogo e ao Google Play para essa verificação.</li>
 </ul>
-<h2>14. Alterações</h2>
+<h2>15. Alterações</h2>
 <p>Se esta política mudar, a data de vigência é atualizada e o novo texto é publicado no jogo em Configurações &gt; Política de privacidade.</p>
-<h2>15. Contato</h2>
+<h2>16. Contato</h2>
 <p>Eazilo!</p>
 <p><a href="mailto:eazilodevp@gmail.com">eazilodevp@gmail.com</a></p>
 </section>
@@ -883,14 +973,14 @@ section+section{margin-top:72px}
 <h2>1. Кратко</h2>
 <ul>
 <li>Чтобы играть, не нужно создавать аккаунт или указывать адрес электронной почты или номер телефона.</li>
-<li>В игре нет сторонних программ (SDK) для аналитики или отслеживания. В ней есть только два компонента Google: Google Play Billing для покупок за реальные деньги и Google AdMob для необязательной рекламы с вознаграждением (разделы 5 и 6).</li>
-<li>Сохранение твоей карьеры и настройки хранятся на твоём устройстве.</li>
+<li>В игре нет сторонних программ (SDK) для аналитики или отслеживания. В ней есть только следующие компоненты Google: Google Play Billing для покупок за реальные деньги, Google AdMob для необязательной рекламы с вознаграждением и Google Play Games Services для необязательного входа и облачного сохранения (разделы 5, 6 и 7).</li>
+<li>Сохранение твоей карьеры и настройки хранятся на твоём устройстве. Если ты вошёл в Google Play Games, копия сохранения хранится также в твоём собственном аккаунте Google (раздел 7).</li>
 <li>Анонимные записи об использовании ведутся, только если ты это разрешишь, остаются на твоём устройстве и сегодня никуда не отправляются.</li>
-<li>Данные покидают твоё устройство только в следующих случаях: когда ты сам открываешь онлайн-режим (на онлайн-сервер игры), когда ты совершаешь покупку (в Google Play) и когда на экране появляется предложение посмотреть рекламу или ты смотришь рекламу (в Google AdMob).</li>
+<li>Данные покидают твоё устройство только в следующих случаях: когда ты сам открываешь онлайн-режим (на онлайн-сервер игры), когда ты совершаешь покупку (в Google Play), когда на экране появляется предложение посмотреть рекламу или ты смотришь рекламу (в Google AdMob), а также пока ты вошёл в Google Play Games (твоё сохранение — в «Сохранённые игры» в твоём аккаунте Google).</li>
 <li>Мы не продаём и не сдаём в аренду твои данные и ни с кем не делимся ими в рекламных целях.</li>
 </ul>
 <h2>2. Данные, хранящиеся на твоём устройстве</h2>
-<p>Сохранение карьеры: имя твоего игрока (если ты его ввёл; иначе — имя выбранного тобой персонажа), выбранный персонаж и внешний вид, твой прогресс (уровень, лига, дерево навыков, коллекция, внутриигровые деньги), статистика твоих матчей и твои настройки. Это сохранение хранится в собственном закрытом хранилище приложения и нам не отправляется.</p>
+<p>Сохранение карьеры: имя твоего игрока (если ты его ввёл; иначе — имя выбранного тобой персонажа), выбранный персонаж и внешний вид, твой прогресс (уровень, лига, дерево навыков, коллекция, внутриигровые деньги), статистика твоих матчей и твои настройки. Это сохранение хранится в собственном закрытом хранилище приложения и нам не отправляется. Если ты вошёл в Google Play Games, его копия хранится в твоём аккаунте Google (раздел 7).</p>
 <p>Предпочтения: язык, звук, твой выбор насчёт передачи данных и твои настройки уведомлений.</p>
 <p>Онлайн-идентификатор: при первом открытии онлайн-режима на твоём устройстве создаются случайный идентификатор и секретный токен, которые хранятся на устройстве (см. раздел 4).</p>
 <p>Журнал покупок: для каждой твоей покупки за реальные деньги токен покупки Google Play и время её начисления хранятся в сохранении карьеры, чтобы одна и та же покупка никогда не была начислена дважды (см. раздел 5).</p>
@@ -915,7 +1005,7 @@ section+section{margin-top:72px}
 <ul>
 <li>Оплату принимает и обрабатывает Google Play. Данные твоей карты или платёжные данные никогда не попадают в игру; мы их не видим.</li>
 <li>Игра получает от Google Play только следующее: ID продукта, токен покупки, номер заказа, время покупки, количество и статус (завершена или ожидает).</li>
-<li>Токен покупки и время её начисления хранятся в сохранении карьеры на твоём устройстве, чтобы одна и та же покупка не была начислена дважды. Эта информация не отправляется ни нам, ни на онлайн-сервер игры.</li>
+<li>Токен покупки и время её начисления хранятся в сохранении карьеры на твоём устройстве, чтобы одна и та же покупка не была начислена дважды. Эта информация не отправляется ни нам, ни на онлайн-сервер игры; если ты пользуешься облачным сохранением, она входит в копию, хранящуюся в твоём аккаунте Google (раздел 7).</li>
 <li>Игра считывает из Google Play страну оплаты твоего аккаунта Google Play. Она используется только на твоём устройстве, чтобы определить, предлагаются ли в этой стране платные наборы карт (например, в Бельгии и Нидерландах платные наборы не показываются); она не хранится и не отправляется.</li>
 <li>Постоянные предметы (персонажи, снаряжение) восстанавливаются из твоего списка покупок Google Play, когда ты переустанавливаешь игру. Ты также можешь запросить это в разделе Настройки &gt; Покупки &gt; Восстановить.</li>
 </ul>
@@ -930,11 +1020,21 @@ section+section{margin-top:72px}
 <li>В регионах, где требуется согласие, ты можешь в любой момент изменить свой выбор насчёт согласия на рекламу в разделе Настройки &gt; Покупки &gt; Реклама и приватность. Ты можешь сбросить или удалить свой рекламный идентификатор в настройках Android.</li>
 </ul>
 <p>Как Google использует рекламные данные: policies.google.com/technologies/ads.</p>
-<h2>7. Резервное копирование Android</h2>
-<p>Если на твоём устройстве включена функция резервного копирования Google, Android может создавать резервную копию данных приложения (включая сохранение карьеры и файлы, описанные в разделах 2 и 3) в твоём собственном аккаунте Google. Эта резервная копия хранится у Google в твоём аккаунте; у нас нет к ней доступа. Управлять резервным копированием можно в настройках Android.</p>
-<h2>8. Разрешения</h2>
+<h2>7. Вход в Google Play Games и облачное сохранение</h2>
+<p>Если в твоей версии игры включены Google Play Games Services, игра по возможности автоматически выполняет вход в Google Play Games; вход обеспечивает Google, и в игре не вводится никакой пароль. Подключиться можно также в разделе Настройки &gt; Play Games. Играть без входа можно всегда; в этом случае ничего из описанного в этом разделе не происходит.</p>
 <ul>
-<li>Интернет: используется для онлайн-режима и рекламы с вознаграждением.</li>
+<li>Игра получает из Google Play Games твоё отображаемое имя в Play Games (игровой псевдоним). Если ты сам не ввёл имя игрока, оно используется как имя твоего игрока.</li>
+<li>Пока ты в системе, копия твоего сохранения записывается в «Сохранённые игры» (Saved Games) в твоём собственном аккаунте Google: после матчей, при возвращении в лобби и когда игра переходит в фоновый режим (в остальное время — не чаще одного раза в две минуты). Копия содержит всё, что есть в сохранении карьеры (раздел 2): имя игрока, персонажа, прогресс, коллекцию, внутриигровые деньги, настройки, журнал покупок с токенами покупок Google Play (раздел 5) и твой онлайн-идентификатор вместе с его секретным токеном (раздел 4). Она хранится в сжатом виде, с кратким описанием (уровень и количество матчей) и значением прогресса.</li>
+<li>Когда ты играешь на другом устройстве с тем же аккаунтом Google, игра считывает эту копию. Если в ней больше прогресса, чем в сохранении на этом устройстве, она его заменяет; если их невозможно сравнить, игра спрашивает тебя, какое оставить. Заменённая копия остаётся на устройстве. Разблокированные предметы и записанные покупки с обеих сторон сохраняются.</li>
+<li>Если ты удалишь карьеру, находясь в системе, облачная копия заменяется отметкой «удалено», в которой остаются только твоя коллекция и онлайн-идентификатор, чтобы удалённая карьера не вернулась на другом устройстве.</li>
+<li>Облачная копия хранится у Google в твоём аккаунте Google. У нас (разработчика) нет к ней доступа, и она не отправляется на онлайн-сервер игры.</li>
+<li>То, как Google обрабатывает данные Play Games, регулируется политикой конфиденциальности Google (policies.google.com/privacy).</li>
+</ul>
+<h2>8. Резервное копирование Android</h2>
+<p>Если на твоём устройстве включена функция резервного копирования Google, Android может создавать резервную копию данных приложения (включая сохранение карьеры и файлы, описанные в разделах 2 и 3) в твоём собственном аккаунте Google. Эта резервная копия хранится у Google в твоём аккаунте; у нас нет к ней доступа. Управлять резервным копированием можно в настройках Android.</p>
+<h2>9. Разрешения</h2>
+<ul>
+<li>Интернет: используется для онлайн-режима, рекламы с вознаграждением и облачного сохранения Play Games.</li>
 <li>Google Play Billing: для покупок за реальные деньги.</li>
 <li>Рекламный идентификатор (только в версиях с включённым рекламным сервисом; добавляется ПО Google Mobile Ads): чтобы Google мог показывать рекламу.</li>
 <li>Вибрация: тактильный отклик во время матчей.</li>
@@ -943,29 +1043,29 @@ section+section{margin-top:72px}
 <li>Запуск при включении устройства: чтобы заново запланировать напоминания после перезагрузки устройства.</li>
 </ul>
 <p>Игра не запрашивает доступ к твоему местоположению, камере, микрофону, контактам или файлам.</p>
-<h2>9. Передача данных третьим лицам</h2>
-<p>Мы не продаём твои данные и ни с кем не делимся ими в рекламных или маркетинговых целях. В онлайн-режиме имя твоего игрока и онлайн-результаты показываются другим игрокам (раздел 4). Покупки проходят через Google Play (раздел 5), а реклама с вознаграждением — через Google AdMob (раздел 6); эти сервисы обрабатывают собираемые ими данные в соответствии с политикой конфиденциальности Google. Помимо этого, данные могут быть раскрыты компетентным органам только в случаях, когда этого требует закон.</p>
-<h2>10. Удаление твоих данных и твои права</h2>
+<h2>10. Передача данных третьим лицам</h2>
+<p>Мы не продаём твои данные и ни с кем не делимся ими в рекламных или маркетинговых целях. В онлайн-режиме имя твоего игрока и онлайн-результаты показываются другим игрокам (раздел 4). Покупки проходят через Google Play (раздел 5), реклама с вознаграждением — через Google AdMob (раздел 6), а вход и облачное сохранение — через Google Play Games Services (раздел 7); эти сервисы обрабатывают собираемые ими данные в соответствии с политикой конфиденциальности Google. Помимо этого, данные могут быть раскрыты компетентным органам только в случаях, когда этого требует закон.</p>
+<h2>11. Удаление твоих данных и твои права</h2>
 <ul>
 <li>Всё на устройстве: удаление игры или очистка данных приложения в настройках Android удаляет с твоего устройства сохранение карьеры, предпочтения, записи об использовании и онлайн-идентификатор.</li>
 <li>Только карьера: Настройки &gt; Удалить карьеру.</li>
+<li>Облачное сохранение: удали данные этой игры в настройках Google Play Games или в своём аккаунте Google (myaccount.google.com). Удаление игры не удаляет облачную копию.</li>
 <li>Онлайн-запись: ты можешь попросить её удалить, написав на указанный выше контактный адрес и указав имя игрока, которое ты используешь в онлайн-режиме. Мы найдём твою запись и удалим её.</li>
 </ul>
-<p>В зависимости от законодательства страны, где ты живёшь (например, GDPR и турецкого закона KVKK), ты имеешь право на доступ к своим данным, на их исправление или удаление и на возражение против их обработки. Чтобы воспользоваться этими правами, напиши на тот же адрес. По поводу данных, которые хранят Google Play и Google AdMob, ты можешь обратиться в Google (myaccount.google.com).</p>
-<h2>11. Дети</h2>
+<p>В зависимости от законодательства страны, где ты живёшь (например, GDPR и турецкого закона KVKK), ты имеешь право на доступ к своим данным, на их исправление или удаление и на возражение против их обработки. Чтобы воспользоваться этими правами, напиши на тот же адрес. По поводу данных, которые хранят Google Play, Google AdMob и Google Play Games, ты можешь обратиться в Google (myaccount.google.com).</p>
+<h2>12. Дети</h2>
 <p>Игра сознательно не собирает персональные данные детей. Если ты считаешь, что ребёнок использовал в онлайн-режиме имя игрока, содержащее личную информацию, напиши нам, и мы удалим эту запись.</p>
-<h2>12. Безопасность</h2>
+<h2>13. Безопасность</h2>
 <p>Данные на устройстве хранятся в закрытом хранилище приложения, к которому другие приложения не имеют доступа. На онлайн-сервере хранится только хеш твоего секретного токена.</p>
-<h2>13. Функции, которых пока нет, но которые запланированы</h2>
+<h2>14. Функции, которых пока нет, но которые запланированы</h2>
 <p>Перечисленного ниже сегодня в игре НЕТ. Прежде чем что-либо из этого будет добавлено, эта политика будет обновлена и, где это требуется, у тебя снова будет запрошено разрешение.</p>
 <ul>
 <li>ПОКА ОТСУТСТВУЕТ: Firebase Analytics и Crashlytics (Google). После добавления, если ты дал разрешение, анонимные записи об использовании и об ошибках, описанные в разделе 3, будут отправляться на серверы Google.</li>
-<li>ПОКА ОТСУТСТВУЕТ: вход через Google Play Games. После добавления твоё отображаемое имя в Play Games может использоваться как имя игрока.</li>
 <li>ПОКА ОТСУТСТВУЕТ: проверка покупок на стороне сервера. После добавления токен покупки будет отправляться для этой проверки на сервер игры и в Google Play.</li>
 </ul>
-<h2>14. Изменения</h2>
+<h2>15. Изменения</h2>
 <p>Если эта политика изменится, дата вступления в силу будет обновлена, а новый текст будет опубликован в игре в разделе Настройки &gt; Политика конфиденциальности.</p>
-<h2>15. Контакт</h2>
+<h2>16. Контакт</h2>
 <p>Eazilo!</p>
 <p><a href="mailto:eazilodevp@gmail.com">eazilodevp@gmail.com</a></p>
 </section>
@@ -978,14 +1078,14 @@ section+section{margin-top:72px}
 <h2>1. Singkatnya</h2>
 <ul>
 <li>Kamu tidak perlu membuat akun atau memberikan alamat email atau nomor telepon untuk bermain.</li>
-<li>Game ini tidak berisi perangkat lunak (SDK) analitik atau pelacakan pihak ketiga. Game ini hanya berisi dua komponen Google: Google Play Billing untuk pembelian dengan uang sungguhan dan Google AdMob untuk iklan berhadiah yang bersifat opsional (bagian 5 dan 6).</li>
-<li>Simpanan karier dan pengaturanmu disimpan di perangkatmu.</li>
+<li>Game ini tidak berisi perangkat lunak (SDK) analitik atau pelacakan pihak ketiga. Game ini hanya berisi komponen Google berikut: Google Play Billing untuk pembelian dengan uang sungguhan, Google AdMob untuk iklan berhadiah yang bersifat opsional, dan Google Play Games Services untuk login dan penyimpanan cloud yang bersifat opsional (bagian 5, 6, dan 7).</li>
+<li>Simpanan karier dan pengaturanmu disimpan di perangkatmu. Jika kamu login ke Google Play Games, salinan simpanan itu juga disimpan di akun Google milikmu sendiri (bagian 7).</li>
 <li>Catatan penggunaan anonim hanya disimpan jika kamu mengizinkannya, tetap berada di perangkatmu, dan saat ini tidak dikirim ke mana pun.</li>
-<li>Data hanya keluar dari perangkatmu dalam kasus-kasus berikut: saat kamu sendiri membuka mode online (ke server online game), saat kamu melakukan pembelian (ke Google Play), dan saat tawaran iklan muncul di layar atau kamu menonton iklan (ke Google AdMob).</li>
+<li>Data hanya keluar dari perangkatmu dalam kasus-kasus berikut: saat kamu sendiri membuka mode online (ke server online game), saat kamu melakukan pembelian (ke Google Play), saat tawaran iklan muncul di layar atau kamu menonton iklan (ke Google AdMob), dan selama kamu login ke Google Play Games (simpananmu, ke Game Tersimpan di akun Google-mu).</li>
 <li>Kami tidak menjual atau menyewakan datamu, dan kami tidak membagikannya kepada siapa pun untuk tujuan iklan.</li>
 </ul>
 <h2>2. Data yang disimpan di perangkatmu</h2>
-<p>Simpanan karier: nama pemainmu (jika kamu mengetiknya; jika tidak, nama karakter yang kamu pilih), karakter dan tampilan yang kamu pilih, progresmu (level, liga, pohon skill, koleksi, uang dalam game), statistik pertandinganmu, dan pengaturanmu. Simpanan ini disimpan di penyimpanan privat milik aplikasi sendiri dan tidak dikirim kepada kami.</p>
+<p>Simpanan karier: nama pemainmu (jika kamu mengetiknya; jika tidak, nama karakter yang kamu pilih), karakter dan tampilan yang kamu pilih, progresmu (level, liga, pohon skill, koleksi, uang dalam game), statistik pertandinganmu, dan pengaturanmu. Simpanan ini disimpan di penyimpanan privat milik aplikasi sendiri dan tidak dikirim kepada kami. Jika kamu login ke Google Play Games, salinannya disimpan di akun Google-mu (bagian 7).</p>
 <p>Preferensi: bahasa, suara, pilihan berbagi datamu, dan preferensi notifikasimu.</p>
 <p>Identitas online: saat pertama kali kamu membuka mode online, sebuah ID acak dan token rahasia dibuat dan disimpan di perangkatmu (lihat bagian 4).</p>
 <p>Catatan pembelian: untuk setiap pembelian dengan uang sungguhan yang kamu lakukan, token pembelian Google Play dan waktu pembelian itu diberikan disimpan di dalam simpanan kariermu, agar pembelian yang sama tidak pernah diberikan dua kali (lihat bagian 5).</p>
@@ -1010,7 +1110,7 @@ section+section{margin-top:72px}
 <ul>
 <li>Google Play menerima dan memproses pembayaran. Detail kartu atau pembayaranmu tidak pernah sampai ke game; kami tidak melihatnya.</li>
 <li>Game hanya menerima hal berikut dari Google Play: ID produk, token pembelian, nomor pesanan, waktu pembelian, jumlah, dan status (selesai atau tertunda).</li>
-<li>Token pembelian dan waktu pembelian itu diberikan disimpan di simpanan karier di perangkatmu untuk mencegah pembelian yang sama diberikan dua kali. Informasi ini tidak dikirim kepada kami atau ke server online game.</li>
+<li>Token pembelian dan waktu pembelian itu diberikan disimpan di simpanan karier di perangkatmu untuk mencegah pembelian yang sama diberikan dua kali. Informasi ini tidak dikirim kepada kami atau ke server online game; jika kamu menggunakan penyimpanan cloud, informasi ini menjadi bagian dari salinan yang disimpan di akun Google-mu (bagian 7).</li>
 <li>Game membaca negara penagihan akun Google Play-mu dari Google Play. Informasi ini hanya digunakan di perangkatmu, untuk menentukan apakah paket kartu berbayar ditawarkan di negara tersebut (misalnya, paket berbayar tidak ditampilkan di Belgia dan Belanda); informasi ini tidak disimpan atau dikirim.</li>
 <li>Item permanen (karakter, perlengkapan) dipulihkan dari daftar pembelian Google Play-mu saat kamu menginstal ulang game. Kamu juga bisa memintanya di Pengaturan &gt; Pembelian &gt; Pulihkan.</li>
 </ul>
@@ -1025,11 +1125,21 @@ section+section{margin-top:72px}
 <li>Di wilayah yang mewajibkan persetujuan, kamu bisa mengubah pilihan persetujuan iklanmu kapan saja di Pengaturan &gt; Pembelian &gt; Privasi iklan. Kamu bisa mereset atau menghapus ID iklanmu di pengaturan Android.</li>
 </ul>
 <p>Cara Google menggunakan data iklan: policies.google.com/technologies/ads.</p>
-<h2>7. Pencadangan Android</h2>
-<p>Jika fitur pencadangan Google diaktifkan di perangkatmu, Android dapat mencadangkan data aplikasi (termasuk simpanan kariermu dan file yang dijelaskan di bagian 2 dan 3) ke akun Google milikmu sendiri. Cadangan tersebut disimpan oleh Google di akunmu; kami tidak memiliki akses ke cadangan itu. Kamu bisa mengelola pencadangan di pengaturan Android.</p>
-<h2>8. Izin</h2>
+<h2>7. Login Google Play Games dan penyimpanan cloud</h2>
+<p>Jika Google Play Games Services diaktifkan di versi game-mu, game akan otomatis memasukkanmu ke Google Play Games bila memungkinkan; proses login ditangani oleh Google, dan tidak ada kata sandi yang dimasukkan di dalam game. Kamu juga bisa menghubungkannya di Pengaturan &gt; Play Games. Kamu selalu bisa bermain tanpa login; dalam hal itu, tidak ada satu pun hal di bagian ini yang terjadi.</p>
 <ul>
-<li>Internet: digunakan untuk mode online dan iklan berhadiah.</li>
+<li>Dari Google Play Games, game menerima nama tampilan Play Games-mu (gamer tag). Jika kamu belum mengetik nama pemain sendiri, nama itu digunakan sebagai nama pemainmu.</li>
+<li>Selama kamu login, salinan simpananmu ditulis ke Game Tersimpan (Saved Games) di akun Google milikmu sendiri: setelah pertandingan, saat kamu kembali ke lobi, dan saat game berpindah ke latar belakang (di luar itu, paling sering sekali setiap dua menit). Salinan ini berisi semua yang ada di simpanan kariermu (bagian 2): nama pemain, karakter, progres, koleksi, uang dalam game, pengaturan, catatan pembelian beserta token pembelian Google Play (bagian 5), dan ID onlinemu beserta token rahasianya (bagian 4). Salinan ini disimpan dalam bentuk terkompresi, dengan deskripsi singkat (level dan jumlah pertandingan) serta sebuah nilai progres.</li>
+<li>Saat kamu bermain di perangkat lain dengan akun Google yang sama, game membaca salinan ini. Jika progresnya lebih banyak daripada simpanan di perangkat itu, salinan ini menggantikannya; jika keduanya tidak dapat dibandingkan, game akan menanyakan mana yang ingin kamu simpan. Salinan yang digantikan tetap ada di perangkat. Item yang sudah terbuka dan pembelian yang sudah tercatat di salah satu sisi tetap dipertahankan.</li>
+<li>Jika kamu menghapus karier saat sedang login, salinan cloud diganti dengan penanda &quot;dihapus&quot; yang hanya menyimpan koleksi dan identitas onlinemu, sehingga karier yang dihapus tidak muncul kembali di perangkat lain.</li>
+<li>Salinan cloud disimpan oleh Google di akun Google-mu. Kami (pengembang) tidak memiliki akses ke salinan itu, dan salinan itu tidak dikirim ke server online game.</li>
+<li>Cara Google memproses data Play Games diatur oleh kebijakan privasi Google (policies.google.com/privacy).</li>
+</ul>
+<h2>8. Pencadangan Android</h2>
+<p>Jika fitur pencadangan Google diaktifkan di perangkatmu, Android dapat mencadangkan data aplikasi (termasuk simpanan kariermu dan file yang dijelaskan di bagian 2 dan 3) ke akun Google milikmu sendiri. Cadangan tersebut disimpan oleh Google di akunmu; kami tidak memiliki akses ke cadangan itu. Kamu bisa mengelola pencadangan di pengaturan Android.</p>
+<h2>9. Izin</h2>
+<ul>
+<li>Internet: digunakan untuk mode online, iklan berhadiah, dan penyimpanan cloud Play Games.</li>
 <li>Google Play Billing: untuk pembelian dengan uang sungguhan.</li>
 <li>ID iklan (hanya di versi dengan layanan iklan yang diaktifkan; ditambahkan oleh perangkat lunak Google Mobile Ads): agar Google dapat menampilkan iklan.</li>
 <li>Getaran: umpan balik haptik selama pertandingan.</li>
@@ -1038,29 +1148,29 @@ section+section{margin-top:72px}
 <li>Berjalan saat perangkat dinyalakan: untuk menjadwalkan ulang pengingat yang direncanakan setelah perangkat dimulai ulang.</li>
 </ul>
 <p>Game tidak meminta akses ke lokasi, kamera, mikrofon, kontak, atau filemu.</p>
-<h2>9. Berbagi</h2>
-<p>Kami tidak menjual datamu dan tidak membagikannya kepada siapa pun untuk tujuan iklan atau pemasaran. Dalam mode online, nama pemain dan hasil onlinemu ditampilkan kepada pemain lain (bagian 4). Pembelian berjalan melalui Google Play (bagian 5) dan iklan berhadiah melalui Google AdMob (bagian 6); layanan-layanan ini memproses data yang mereka kumpulkan berdasarkan kebijakan privasi Google. Selain itu, data hanya dapat diungkapkan kepada otoritas yang berwenang jika diwajibkan oleh hukum.</p>
-<h2>10. Menghapus datamu dan hak-hakmu</h2>
+<h2>10. Berbagi</h2>
+<p>Kami tidak menjual datamu dan tidak membagikannya kepada siapa pun untuk tujuan iklan atau pemasaran. Dalam mode online, nama pemain dan hasil onlinemu ditampilkan kepada pemain lain (bagian 4). Pembelian berjalan melalui Google Play (bagian 5), iklan berhadiah melalui Google AdMob (bagian 6), serta login dan penyimpanan cloud melalui Google Play Games Services (bagian 7); layanan-layanan ini memproses data yang mereka kumpulkan berdasarkan kebijakan privasi Google. Selain itu, data hanya dapat diungkapkan kepada otoritas yang berwenang jika diwajibkan oleh hukum.</p>
+<h2>11. Menghapus datamu dan hak-hakmu</h2>
 <ul>
 <li>Semua yang ada di perangkat: meng-uninstal game, atau menghapus data aplikasi di pengaturan Android, akan menghapus simpanan karier, preferensi, catatan penggunaan, dan identitas onlinemu dari perangkatmu.</li>
 <li>Hanya karier: Pengaturan &gt; Hapus karier.</li>
+<li>Simpanan cloud: hapus data game ini di pengaturan Google Play Games atau di akun Google-mu (myaccount.google.com). Meng-uninstal game tidak menghapus salinan cloud.</li>
 <li>Catatan online: kamu bisa meminta agar catatan ini dihapus dengan menulis ke alamat kontak di atas dan menyertakan nama pemain yang kamu gunakan di mode online. Kami akan menemukan catatanmu dan menghapusnya.</li>
 </ul>
-<p>Tergantung pada hukum di tempat kamu tinggal (misalnya GDPR dan KVKK Turki), kamu berhak mengakses datamu, meminta datamu diperbaiki atau dihapus, dan mengajukan keberatan atas pemrosesannya. Untuk menggunakan hak-hak ini, tulislah ke alamat yang sama. Untuk data yang disimpan oleh Google Play dan Google AdMob, kamu bisa menghubungi Google (myaccount.google.com).</p>
-<h2>11. Anak-anak</h2>
+<p>Tergantung pada hukum di tempat kamu tinggal (misalnya GDPR dan KVKK Turki), kamu berhak mengakses datamu, meminta datamu diperbaiki atau dihapus, dan mengajukan keberatan atas pemrosesannya. Untuk menggunakan hak-hak ini, tulislah ke alamat yang sama. Untuk data yang disimpan oleh Google Play, Google AdMob, dan Google Play Games, kamu bisa menghubungi Google (myaccount.google.com).</p>
+<h2>12. Anak-anak</h2>
 <p>Game ini tidak dengan sengaja mengumpulkan data pribadi dari anak-anak. Jika kamu yakin ada anak yang menggunakan nama pemain berisi informasi pribadi di mode online, kirimkan pesan kepada kami dan kami akan menghapus catatan tersebut.</p>
-<h2>12. Keamanan</h2>
+<h2>13. Keamanan</h2>
 <p>Data di perangkat disimpan di penyimpanan privat aplikasi, yang tidak dapat diakses oleh aplikasi lain. Di server online, hanya hash dari token rahasiamu yang disimpan.</p>
-<h2>13. Fitur yang belum ada tetapi direncanakan</h2>
+<h2>14. Fitur yang belum ada tetapi direncanakan</h2>
 <p>Hal-hal berikut BELUM ada di dalam game saat ini. Sebelum salah satunya ditambahkan, kebijakan ini akan diperbarui dan, jika diwajibkan, kamu akan dimintai izin lagi.</p>
 <ul>
 <li>BELUM ADA: Firebase Analytics dan Crashlytics (Google). Setelah ditambahkan, dan jika kamu telah memberikan izin, catatan penggunaan anonim dan catatan error yang dijelaskan di bagian 3 akan dikirim ke server Google.</li>
-<li>BELUM ADA: Masuk dengan Google Play Games. Setelah ditambahkan, nama tampilan Play Games-mu dapat digunakan sebagai nama pemainmu.</li>
 <li>BELUM ADA: Verifikasi pembelian di sisi server. Setelah ditambahkan, token pembelian akan dikirim ke server game dan ke Google Play untuk verifikasi tersebut.</li>
 </ul>
-<h2>14. Perubahan</h2>
+<h2>15. Perubahan</h2>
 <p>Jika kebijakan ini berubah, tanggal berlaku akan diperbarui dan teks baru akan diterbitkan di dalam game di Pengaturan &gt; Kebijakan privasi.</p>
-<h2>15. Kontak</h2>
+<h2>16. Kontak</h2>
 <p>Eazilo!</p>
 <p><a href="mailto:eazilodevp@gmail.com">eazilodevp@gmail.com</a></p>
 </section>
